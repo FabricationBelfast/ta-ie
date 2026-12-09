@@ -1,0 +1,2797 @@
+{
+  "papers": {
+    "esri-2025": {
+      "title": "Economic Overview of Ireland and Northern Ireland",
+      "author": "Adele Bergin, Seamus McGuinness & Conor Banahan",
+      "publisher": "Economic and Social Research Institute (ESRI), Research Series 203",
+      "year": 2025,
+      "type": "Peer-reviewed research",
+      "url": "https://www.esri.ie/system/files/publications/RS203.pdf",
+      "note": "Independent research for the Shared Island Unit, Department of the Taoiseach. The main comparative statistical source used here."
+    },
+    "doyle-2026": {
+      "title": "The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention",
+      "author": "John Doyle",
+      "publisher": "Irish Studies in International Affairs 37(2), ARINS / Royal Irish Academy",
+      "year": 2026,
+      "type": "Peer-reviewed research",
+      "url": "https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf",
+      "note": "Peer-reviewed article; the linked PDF is the author's pre-publication version of the same analysis. Funded by the Ireland Funds through the DCU / Ulster University All-Island Economy programme."
+    },
+    "doyle-2021": {
+      "title": "Why the 'Subvention' does not Matter: Northern Ireland and the All-Ireland Economy",
+      "author": "John Doyle",
+      "publisher": "Irish Studies in International Affairs 32(2), ARINS / Royal Irish Academy",
+      "year": 2021,
+      "type": "Peer-reviewed research",
+      "url": "https://doras.dcu.ie/28451/1/project_muse_810176.pdf",
+      "note": "Peer-reviewed article, open access via DCU's repository. Uses 2019 data; superseded in part by the 2026 article."
+    },
+    "hubner-2015": {
+      "title": "Modeling Irish Unification",
+      "author": "Kurt Hübner, Renger van Nieuwkoop & Yuri Tricys",
+      "publisher": "KLC Consulting for Tomorrow",
+      "year": 2015,
+      "type": "Commissioned economic modelling",
+      "url": "https://cain.ulster.ac.uk/issues/unification/hubner_2015-08.pdf",
+      "note": "Computable general equilibrium modelling, not a forecast. Scenarios are comparative exercises against a no-unity baseline, and the report says so explicitly."
+    },
+    "sinnfein-2020": {
+      "title": "Economic Benefits of a United Ireland",
+      "author": "Sinn Féin",
+      "publisher": "Sinn Féin discussion document",
+      "year": 2020,
+      "type": "Advocacy document",
+      "url": "https://sinnfein.ie/wp-content/uploads/2025/04/Economic_Benefits_of_a_United_Ireland3.pdf",
+      "note": "This is a party policy document, not neutral research. It is included because its subvention arithmetic is widely cited in the debate, and every fact drawn from it is labelled as an advocacy source on the page."
+    },
+    "doyle-magennis-2026": {
+      "title": "The All-Island Economy: Making Sense of the Wider Picture",
+      "author": "John Doyle & Eoin Magennis",
+      "publisher": "Irish Studies in International Affairs 37(2), ARINS / Royal Irish Academy",
+      "year": 2026,
+      "type": "Peer-reviewed research",
+      "url": "https://muse.jhu.edu/article/994241",
+      "note": "Open access on Project MUSE, but the site blocked automated retrieval. No facts are drawn from it; only its headline 40 per cent productivity figure is repeated in doyle-2026, which is cited instead."
+    },
+    "otoole-mcbride-2025": {
+      "title": "For and Against a United Ireland",
+      "author": "Fintan O'Toole & Sam McBride",
+      "publisher": "Royal Irish Academy",
+      "year": 2025,
+      "type": "Book (essays)",
+      "url": "https://shop.ria.ie/en-us/products/for-and-against-a-united-ireland",
+      "note": "A book of essays, not an empirical study. No statistics are drawn from it."
+    },
+    "ons-2025": {
+      "title": "Country and regional public sector finances",
+      "author": "Office for National Statistics (ONS)",
+      "publisher": "ONS",
+      "year": 2025,
+      "type": "Official statistics",
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/countryandregionalpublicsectorfinancesrevenuetables",
+      "note": "The primary data behind the subvention figures. The ONS labels these experimental statistics. Facts are cited via the papers that analyse them rather than re-extracted here."
+    },
+    "nisra-2025": {
+      "title": "Northern Ireland Economic Trade Statistics",
+      "author": "Northern Ireland Statistics and Research Agency (NISRA)",
+      "publisher": "NISRA",
+      "year": 2025,
+      "type": "Official statistics",
+      "url": "https://www.nisra.gov.uk/statistics/business/ni-economic-trade",
+      "note": "The primary source for Northern Ireland trade flows. Facts are cited via the papers that analyse them rather than re-extracted here."
+    }
+  },
+  "facts": [
+    {
+      "id": "population-2022",
+      "cluster": "demography",
+      "tags": [
+        "population"
+      ],
+      "claim": "Population, Republic and Northern Ireland",
+      "stat": "5.06 million vs 1.91 million",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 24, Table 3.1",
+      "primary": "CSO / NISRA / OECD",
+      "note": "The Republic has more than two and a half times the population of Northern Ireland.",
+      "caveat": "These are mid-year estimates on different collection systems; small revisions are routine."
+    },
+    {
+      "id": "population-growth",
+      "cluster": "demography",
+      "tags": [
+        "population"
+      ],
+      "claim": "Population growth, 2010 to 2022",
+      "stat": "11.2% vs 5.9%",
+      "year": "2010-2022",
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 24",
+      "primary": "CSO / NISRA",
+      "note": "Much of the Republic's faster growth came from net inward migration rather than births alone."
+    },
+    {
+      "id": "age-65-share",
+      "cluster": "demography",
+      "tags": [
+        "ageing"
+      ],
+      "claim": "Share of population aged 65 and over",
+      "stat": "15.0% vs 17.6%",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 24, Table 3.1",
+      "primary": "OECD regional statistics",
+      "note": "Northern Ireland has the older age profile, which raises future pension and health costs."
+    },
+    {
+      "id": "age-working-share",
+      "cluster": "demography",
+      "tags": [
+        "ageing"
+      ],
+      "claim": "Share of population aged 15 to 64",
+      "stat": "65.3% vs 63.3%",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 24, Table 3.1",
+      "primary": "OECD regional statistics",
+      "note": "The Republic has a two-point larger working-age share, which flatters its dependency ratios."
+    },
+    {
+      "id": "old-age-dependency",
+      "cluster": "demography",
+      "tags": [
+        "ageing"
+      ],
+      "claim": "Old-age dependency ratio",
+      "stat": "23.1 vs 27.7",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 25, Table 3.1",
+      "primary": "OECD regional statistics",
+      "note": "Ratio of people aged 65 and over to people aged 15 to 64. Higher means fewer workers per pensioner."
+    },
+    {
+      "id": "age-under-15-share",
+      "cluster": "demography",
+      "tags": [
+        "ageing",
+        "population"
+      ],
+      "claim": "Share of population aged under 15",
+      "stat": "19.7% vs 19.1%",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 25, Table 3.1",
+      "primary": "OECD regional statistics",
+      "note": "The child share is almost identical, so the age difference between the two populations is concentrated at the older end."
+    },
+    {
+      "id": "total-dependency-ratio",
+      "cluster": "demography",
+      "tags": [
+        "ageing"
+      ],
+      "claim": "Total dependency ratio",
+      "stat": "53.2 vs 57.9",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 25, Table 3.1",
+      "primary": "OECD regional statistics",
+      "note": "Children and people aged 65 and over relative to the working-age population. Higher means more dependants per worker."
+    },
+    {
+      "id": "employment-rate",
+      "cluster": "labour",
+      "tags": [
+        "jobs"
+      ],
+      "claim": "Employment rate, ages 16 to 64",
+      "stat": "73.3% vs 70.3%",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 25, Table 3.1",
+      "primary": "NISRA Labour Force Survey / CSO",
+      "note": "The position reversed after 2010: Northern Ireland had the higher employment rate before the crash."
+    },
+    {
+      "id": "participation-rate",
+      "cluster": "labour",
+      "tags": [
+        "jobs"
+      ],
+      "claim": "Labour force participation, ages 16 to 64",
+      "stat": "76.8% vs 72.4%",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 25, Table 3.1",
+      "primary": "NISRA Labour Force Survey / CSO",
+      "note": "A 4.4 point gap in participation is a large part of the difference in employment rates."
+    },
+    {
+      "id": "unemployment-peak",
+      "cluster": "labour",
+      "tags": [
+        "jobs",
+        "history"
+      ],
+      "claim": "Peak unemployment rate during the financial crisis",
+      "stat": "just under 16%",
+      "year": 2012,
+      "geography": "Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 26",
+      "primary": "OECD regional labour database",
+      "note": "The Republic's business cycle is markedly more volatile than Northern Ireland's."
+    },
+    {
+      "id": "unemployment-2023",
+      "cluster": "labour",
+      "tags": [
+        "jobs"
+      ],
+      "claim": "Unemployment gap, 2023",
+      "stat": "Northern Ireland about 1.8 points lower",
+      "year": 2023,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 26",
+      "primary": "OECD regional labour database",
+      "note": "Low measured unemployment coexists with high economic inactivity in Northern Ireland."
+    },
+    {
+      "id": "gni-per-capita-gap",
+      "cluster": "macro",
+      "tags": [
+        "living-standards",
+        "output"
+      ],
+      "claim": "Output per person: Irish GNI* vs Northern Ireland GDP",
+      "stat": "€53,400 vs €34,100 (56.5% gap)",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 32, Table 4.1",
+      "primary": "OECD / CSO",
+      "note": "GNI* strips out some multinational accounting effects that inflate Irish GDP.",
+      "caveat": "Comparing a national measure (GNI*) with a regional one (GDP) is not like-for-like. Irish GDP per capita was €104,200 on the same table, but the ESRI treats that figure as distorted."
+    },
+    {
+      "id": "gdp-per-capita-gap",
+      "cluster": "macro",
+      "tags": [
+        "living-standards",
+        "output"
+      ],
+      "claim": "GDP per capita on the headline measure",
+      "stat": "€104,200 vs €34,100 (205% gap)",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 32, Table 4.1",
+      "primary": "OECD / CSO",
+      "note": "Included to show how much the choice of measure matters, not as a living-standards estimate.",
+      "caveat": "The ESRI explicitly says Irish GDP overstates the true gap because of multinational profit shifting."
+    },
+    {
+      "id": "gni-growth-gap",
+      "cluster": "macro",
+      "tags": [
+        "living-standards",
+        "growth"
+      ],
+      "claim": "Growth in output per person, 2015 to 2022",
+      "stat": "26.7% vs 14.8%",
+      "year": "2015-2022",
+      "geography": "Republic of Ireland (GNI*) vs Northern Ireland (GDP)",
+      "paper": "esri-2025",
+      "ref": "p. 32, Table 4.1",
+      "primary": "OECD / CSO",
+      "note": "The gap widened over the period rather than closing."
+    },
+    {
+      "id": "disposable-income-gap",
+      "cluster": "macro",
+      "tags": [
+        "living-standards",
+        "income"
+      ],
+      "claim": "Household disposable income per equivalised household",
+      "stat": "€35,300 vs €29,900 (18.3% gap)",
+      "year": 2018,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 33, Table 4.2",
+      "primary": "OECD regional economy database",
+      "note": "After taxes and transfers, and adjusted for household size, the gap is smaller than the output gap.",
+      "caveat": "The most recent comparable year is 2018. This is the ESRI's preferred living-standards measure precisely because it is less distorted than GDP."
+    },
+    {
+      "id": "disposable-income-growth",
+      "cluster": "macro",
+      "tags": [
+        "living-standards",
+        "income"
+      ],
+      "claim": "Growth in household disposable income, 2011 to 2018",
+      "stat": "33.5% vs 31.2%",
+      "year": "2011-2018",
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 33, Table 4.2",
+      "primary": "OECD regional economy database",
+      "note": "Similar growth rates, but from different starting levels, so the cash gap widened."
+    },
+    {
+      "id": "disposable-income-regions",
+      "cluster": "regional",
+      "tags": [
+        "living-standards",
+        "income",
+        "regional"
+      ],
+      "claim": "Household disposable income gap with Northern Ireland, by Irish region",
+      "stat": "Eastern and Midland 24.1%, Southern 15.8%, Northern and Western 6.9%",
+      "year": 2018,
+      "geography": "Irish NUTS2 regions vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 33, Table 4.2",
+      "primary": "OECD regional economy database",
+      "note": "The border and western region is much closer to Northern Ireland's income level than Dublin is.",
+      "caveat": "Regional figures are gross of some tax and welfare effects and are three NUTS2 blocks, not counties."
+    },
+    {
+      "id": "hourly-earnings-gap",
+      "cluster": "macro",
+      "tags": [
+        "wages",
+        "living-standards"
+      ],
+      "claim": "Hourly earnings, purchasing-power adjusted",
+      "stat": "36% higher in the Republic",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 33",
+      "primary": "CSO Earnings and Labour Costs / NISRA ASHE",
+      "note": "The PPP ratio fell from 1.42 to 1.36 between 2011 and 2022, so there was some convergence.",
+      "caveat": "Gross earnings, before tax. The Republic's more progressive income tax narrows the net gap."
+    },
+    {
+      "id": "gini-gap",
+      "cluster": "macro",
+      "tags": [
+        "inequality"
+      ],
+      "claim": "Gini coefficient after taxes and transfers",
+      "stat": "0.309 vs 0.288",
+      "year": "2013 (Republic), 2011 (Northern Ireland)",
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 34",
+      "primary": "OECD",
+      "note": "Measured inequality was slightly higher in the Republic, despite its more progressive tax system.",
+      "caveat": "The OECD has not updated these comparable series, so the data are over a decade old."
+    },
+    {
+      "id": "consumption-per-capita",
+      "cluster": "macro",
+      "tags": [
+        "living-standards"
+      ],
+      "claim": "Household final consumption per capita",
+      "stat": "€19,299 vs €21,246 (about 10% higher in the Republic)",
+      "year": 2020,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 37, Table 5.1",
+      "primary": "NISRA / CSO",
+      "note": "Actual household spending is much closer than headline GDP suggests."
+    },
+    {
+      "id": "government-expenditure-per-capita",
+      "cluster": "fiscal",
+      "tags": [
+        "spending"
+      ],
+      "claim": "Net government expenditure per capita",
+      "stat": "€10,240 vs €10,724 (4.7% higher in the Republic)",
+      "year": 2020,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 37, Table 5.1",
+      "primary": "NISRA / CSO",
+      "note": "Excludes cash transfers and debt interest, so it measures services rather than total spending."
+    },
+    {
+      "id": "capital-formation-per-capita",
+      "cluster": "macro",
+      "tags": [
+        "investment"
+      ],
+      "claim": "Gross capital formation per capita",
+      "stat": "€4,639 vs €34,668",
+      "year": 2020,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 37, Table 5.1",
+      "primary": "NISRA / CSO",
+      "note": "The Irish figure is heavily inflated by multinational aircraft leasing and intellectual property.",
+      "caveat": "Not a usable measure of real investment activity. It is included here because it is often quoted without that warning."
+    },
+    {
+      "id": "ni-gb-import-share",
+      "cluster": "trade",
+      "tags": [
+        "brexit",
+        "trade"
+      ],
+      "claim": "Great Britain's share of Northern Ireland trade",
+      "stat": "imports 59% to 54%; exports 69% to 59%",
+      "year": "2015-2022",
+      "geography": "Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 37",
+      "primary": "NISRA Broad Economy Sales and Exports Statistics",
+      "note": "Britain remains the largest single market, but its share fell in every category."
+    },
+    {
+      "id": "ni-gb-services-share",
+      "cluster": "trade",
+      "tags": [
+        "brexit",
+        "trade"
+      ],
+      "claim": "Great Britain's share of Northern Ireland services imports",
+      "stat": "80% to 65%",
+      "year": "2015-2022",
+      "geography": "Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 37",
+      "primary": "NISRA",
+      "note": "The sharpest single shift in the trade data is in services bought in from Britain."
+    },
+    {
+      "id": "ireland-share-ni-trade",
+      "cluster": "trade",
+      "tags": [
+        "trade"
+      ],
+      "claim": "The Republic's share of Northern Ireland trade",
+      "stat": "exports 14.4% to 21.9%; imports 9.9% to 15.4%",
+      "year": "2015-2022",
+      "geography": "Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 37",
+      "primary": "NISRA",
+      "note": "The ESRI attributes the east-west to north-south realignment to a large extent to Brexit."
+    },
+    {
+      "id": "ni-ireland-trade-values",
+      "cluster": "trade",
+      "tags": [
+        "trade"
+      ],
+      "claim": "Northern Ireland goods and services trade with the Republic",
+      "stat": "exports £3.3bn to £6.4bn; imports £2.0bn to £3.5bn",
+      "year": "2015-2022",
+      "geography": "Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 38, Table 5.2",
+      "primary": "NISRA Broad Economy Sales and Exports Statistics",
+      "note": "Trade with the Republic roughly doubled in cash terms over seven years."
+    },
+    {
+      "id": "ni-total-trade",
+      "cluster": "trade",
+      "tags": [
+        "trade"
+      ],
+      "claim": "Northern Ireland total exports and imports",
+      "stat": "exports £23.2bn to £29.0bn; imports £19.7bn to £22.9bn",
+      "year": "2015-2022",
+      "geography": "Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 38, Table 5.2",
+      "primary": "NISRA",
+      "note": "Total trade grew by about a quarter while its direction changed."
+    },
+    {
+      "id": "ni-services-ireland",
+      "cluster": "trade",
+      "tags": [
+        "trade"
+      ],
+      "claim": "Northern Ireland services exports to the Republic",
+      "stat": "£0.6bn to £1.7bn",
+      "year": "2015-2022",
+      "geography": "Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 38, Table 5.2",
+      "primary": "NISRA",
+      "note": "Services are the fastest-growing part of north-south trade, from a small base."
+    },
+    {
+      "id": "uk-share-irish-exports",
+      "cluster": "trade",
+      "tags": [
+        "brexit",
+        "trade"
+      ],
+      "claim": "The UK's share of Irish exports and imports",
+      "stat": "exports 16.0% to 12.0%; imports 14.0% to 11.9%",
+      "year": "2015-2022",
+      "geography": "Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 39, Table 5.3",
+      "primary": "CSO",
+      "note": "The UK market's share of Irish exports fell by a quarter in seven years.",
+      "caveat": "Irish trade totals are distorted by multinational activity, so shares are more reliable than levels."
+    },
+    {
+      "id": "irish-total-exports",
+      "cluster": "trade",
+      "tags": [
+        "trade"
+      ],
+      "claim": "Total Irish exports",
+      "stat": "€232.6bn to €548.4bn",
+      "year": "2015-2022",
+      "geography": "Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 39, Table 5.3",
+      "primary": "CSO",
+      "note": "Growth of this scale is not a measure of domestic industrial expansion; much is multinational accounting."
+    },
+    {
+      "id": "tax-per-capita",
+      "cluster": "fiscal",
+      "tags": [
+        "tax"
+      ],
+      "claim": "Total tax receipts per capita",
+      "stat": "€16,404 vs €27,970",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 40, Table 5.4",
+      "primary": "ONS Taxes and Revenue Database / CSO",
+      "note": "The Republic collects nearly €7,000 more per person, mostly from income and corporation tax."
+    },
+    {
+      "id": "income-tax-per-capita",
+      "cluster": "fiscal",
+      "tags": [
+        "tax"
+      ],
+      "claim": "Personal income tax per capita",
+      "stat": "€2,980 vs €6,725",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 40, Table 5.4",
+      "primary": "ONS / CSO",
+      "note": "People in Northern Ireland pay less than half the per-capita income tax of their southern counterparts.",
+      "caveat": "This reflects lower average incomes and a less progressive system, not necessarily a lighter burden on every household."
+    },
+    {
+      "id": "corporation-tax-per-capita",
+      "cluster": "fiscal",
+      "tags": [
+        "tax"
+      ],
+      "claim": "Corporation tax per capita and share of tax take",
+      "stat": "€1,018 vs €5,760; 6.2% vs 20.6% of receipts",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 40, Table 5.4",
+      "primary": "ONS / CSO",
+      "note": "Irish corporation tax receipts are concentrated in a small number of multinational firms.",
+      "caveat": "Corporation tax is the most volatile part of the Irish tax base and is not a stable funding source for a larger state."
+    },
+    {
+      "id": "vat-per-capita",
+      "cluster": "fiscal",
+      "tags": [
+        "tax"
+      ],
+      "claim": "VAT receipts per capita and share",
+      "stat": "€3,966 vs €4,899; 24.2% vs 17.5% of tax",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 40, Table 5.4",
+      "primary": "ONS / CSO",
+      "note": "VAT is a larger share of the Northern Ireland tax base than of the Republic's."
+    },
+    {
+      "id": "social-contributions-per-capita",
+      "cluster": "fiscal",
+      "tags": [
+        "tax"
+      ],
+      "claim": "Social contributions per capita",
+      "stat": "€2,770 vs €3,480",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 40, Table 5.4",
+      "primary": "ONS / CSO",
+      "note": "The Republic collects €710 more per person in social insurance."
+    },
+    {
+      "id": "total-expenditure-per-capita",
+      "cluster": "fiscal",
+      "tags": [
+        "spending"
+      ],
+      "claim": "Total gross government expenditure per capita",
+      "stat": "€27,470 vs €22,279 (€5,191 higher in Northern Ireland)",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 40",
+      "primary": "ONS National Accounts / Irish Budget Expenditure Report",
+      "note": "Northern Ireland spends more per person while raising less tax per person.",
+      "caveat": "This is gross expenditure, including items such as debt interest that a united Ireland would not inherit in the same form."
+    },
+    {
+      "id": "capital-share-expenditure",
+      "cluster": "fiscal",
+      "tags": [
+        "spending",
+        "investment"
+      ],
+      "claim": "Capital share of government expenditure",
+      "stat": "8.7% vs 13.4%",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 40",
+      "primary": "ONS / Irish Budget Expenditure Report",
+      "note": "The Republic devotes a larger share of spending to capital projects."
+    },
+    {
+      "id": "health-share-expenditure",
+      "cluster": "health",
+      "tags": [
+        "spending"
+      ],
+      "claim": "Health as a share of government expenditure",
+      "stat": "17.3% vs 26.3%",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 40",
+      "primary": "ONS / Irish Budget Expenditure Report",
+      "note": "The Republic allocates a much larger share of per-capita spending to health."
+    },
+    {
+      "id": "education-share-expenditure",
+      "cluster": "education",
+      "tags": [
+        "spending"
+      ],
+      "claim": "Education as a share of government expenditure",
+      "stat": "9.5% vs 10.7%",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 40",
+      "primary": "ONS / Irish Budget Expenditure Report",
+      "note": "The shares are close, but the cash totals differ with the size of each economy."
+    },
+    {
+      "id": "social-protection-per-capita",
+      "cluster": "fiscal",
+      "tags": [
+        "spending",
+        "welfare"
+      ],
+      "claim": "Social protection spending per capita",
+      "stat": "€8,266 vs €6,211",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 41, Table 5.5",
+      "primary": "ONS / Irish Budget Expenditure Report",
+      "note": "Northern Ireland spends about a third more per person on social protection."
+    },
+    {
+      "id": "defence-per-capita",
+      "cluster": "fiscal",
+      "tags": [
+        "defence",
+        "spending"
+      ],
+      "claim": "Defence spending per capita",
+      "stat": "€1,196 vs €282",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 41, Table 5.5",
+      "primary": "ONS / Irish Budget Expenditure Report",
+      "note": "The Northern Ireland figure is an allocated share of UK-wide defence, most of which is spent elsewhere."
+    },
+    {
+      "id": "health-per-capita",
+      "cluster": "health",
+      "tags": [
+        "spending"
+      ],
+      "claim": "Health spending per capita",
+      "stat": "€4,739 vs €5,853",
+      "year": "2022-2023",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 41, Table 5.5",
+      "primary": "ONS / Irish Budget Expenditure Report",
+      "note": "The Republic spends about a quarter more per person on health."
+    },
+    {
+      "id": "debt-interest-per-capita",
+      "cluster": "fiscal",
+      "tags": [
+        "debt",
+        "spending"
+      ],
+      "claim": "Allocated public debt interest per capita in Northern Ireland",
+      "stat": "€2,696, or 9.8% of expenditure",
+      "year": "2022-2023",
+      "geography": "Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 41, Table 5.5",
+      "primary": "ONS National Accounts",
+      "note": "This is an accounting allocation of UK debt interest, not a payment made by Northern Ireland."
+    },
+    {
+      "id": "public-sector-employment",
+      "cluster": "labour",
+      "tags": [
+        "jobs",
+        "public-sector"
+      ],
+      "claim": "Public sector share of employment",
+      "stat": "29.2% vs 25.3%",
+      "year": 2019,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 42",
+      "primary": "OECD regional economy database",
+      "note": "The gap has narrowed over time but remains four points."
+    },
+    {
+      "id": "high-wage-sector-jobs",
+      "cluster": "labour",
+      "tags": [
+        "jobs",
+        "wages"
+      ],
+      "claim": "Information and financial services share of employment",
+      "stat": "9.8% vs 5.4%",
+      "year": 2019,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 42",
+      "primary": "OECD regional economy database",
+      "note": "These are typically the highest-wage, highest-productivity sectors."
+    },
+    {
+      "id": "manufacturing-gva-share",
+      "cluster": "macro",
+      "tags": [
+        "sectors"
+      ],
+      "claim": "Manufacturing share of gross value added",
+      "stat": "44.2% vs 16.9%",
+      "year": 2019,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 43, Table 6.1",
+      "primary": "OECD regional economy database",
+      "note": "The Irish figure is dominated by foreign-owned pharmaceutical manufacturing.",
+      "caveat": "This is the clearest example of multinational distortion in the data. It does not mean Ireland has a proportionately larger real industrial base."
+    },
+    {
+      "id": "ict-gva-share",
+      "cluster": "macro",
+      "tags": [
+        "sectors"
+      ],
+      "claim": "Information and communication share of gross value added",
+      "stat": "18.3% vs 4.6%",
+      "year": 2019,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 43, Table 6.1",
+      "primary": "OECD regional economy database",
+      "note": "Roughly three times the share of Northern Ireland, and about three times its own employment share."
+    },
+    {
+      "id": "real-estate-gva-share",
+      "cluster": "macro",
+      "tags": [
+        "sectors"
+      ],
+      "claim": "Real estate share of gross value added",
+      "stat": "12.3% vs 4.1%",
+      "year": 2019,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 43, Table 6.1",
+      "primary": "OECD regional economy database",
+      "note": "One of the few sectors where Northern Ireland's output share is much larger."
+    },
+    {
+      "id": "public-admin-gva-share",
+      "cluster": "macro",
+      "tags": [
+        "sectors",
+        "public-sector"
+      ],
+      "claim": "Public administration, education, health and social work share of gross value added",
+      "stat": "23.0% vs 8.8%",
+      "year": 2019,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 43, Table 6.1",
+      "primary": "OECD regional economy database",
+      "note": "The public sector is a much larger part of the Northern Ireland economy."
+    },
+    {
+      "id": "productivity-per-hour",
+      "cluster": "macro",
+      "tags": [
+        "productivity"
+      ],
+      "claim": "Average labour productivity per hour worked",
+      "stat": "€2,847 vs €1,087",
+      "year": 2021,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 44, Table 6.2",
+      "primary": "OECD regional labour markets database",
+      "note": "Ireland's average is more than two and a half times Northern Ireland's, in both 2015 and 2021.",
+      "caveat": "The Irish average is pulled up by a small number of very high-value multinational sectors. The ESRI says the gap is real but smaller outside those sectors."
+    },
+    {
+      "id": "manufacturing-productivity",
+      "cluster": "macro",
+      "tags": [
+        "productivity",
+        "sectors"
+      ],
+      "claim": "Manufacturing productivity per hour",
+      "stat": "€571,000 vs €86,000",
+      "year": 2021,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 44, Table 6.2",
+      "primary": "OECD regional labour markets database",
+      "note": "The single widest sectoral productivity gap in the ESRI tables."
+    },
+    {
+      "id": "ict-productivity",
+      "cluster": "macro",
+      "tags": [
+        "productivity",
+        "sectors"
+      ],
+      "claim": "Information and communication productivity per hour",
+      "stat": "€489,000 vs €90,000",
+      "year": 2021,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 44, Table 6.2",
+      "primary": "OECD regional labour markets database",
+      "note": "The Republic's second-largest productivity advantage, and the sector that grew fastest."
+    },
+    {
+      "id": "productivity-sectors-lagging",
+      "cluster": "macro",
+      "tags": [
+        "productivity"
+      ],
+      "claim": "Sectors where Northern Ireland productivity lagged the Republic",
+      "stat": "8 of 10",
+      "year": 2021,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 43",
+      "primary": "OECD regional labour markets database",
+      "note": "Northern Ireland was more productive only in construction and agriculture."
+    },
+    {
+      "id": "fdi-employment-share",
+      "cluster": "macro",
+      "tags": [
+        "fdi",
+        "jobs"
+      ],
+      "claim": "Foreign-owned firms' share of employment",
+      "stat": "28.2% vs 13.3%",
+      "year": 2021,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 44",
+      "primary": "CSO Business in Ireland / NISRA IDBR",
+      "note": "Foreign firms employ more than twice the share of the workforce in the Republic."
+    },
+    {
+      "id": "fdi-jobs-growth",
+      "cluster": "macro",
+      "tags": [
+        "fdi",
+        "jobs"
+      ],
+      "claim": "Employment in foreign-owned firms, 2015 to 2021",
+      "stat": "304,000 to 572,000 vs 82,000 to 89,000",
+      "year": "2015-2021",
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 44",
+      "primary": "CSO / NISRA",
+      "note": "The Republic added 268,000 foreign-owned jobs; Northern Ireland added 7,000."
+    },
+    {
+      "id": "fdi-turnover-per-worker",
+      "cluster": "macro",
+      "tags": [
+        "fdi",
+        "productivity"
+      ],
+      "claim": "Turnover per worker in foreign-owned firms",
+      "stat": "€1.346 million vs €296,000",
+      "year": 2021,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 45, Table 6.3",
+      "primary": "CSO / ONS",
+      "note": "Foreign-owned firms in the Republic turn over almost five times as much per worker.",
+      "caveat": "Turnover is not profit or value added, and Irish figures include contract manufacturing and leasing activity."
+    },
+    {
+      "id": "fdi-firm-count",
+      "cluster": "macro",
+      "tags": [
+        "fdi"
+      ],
+      "claim": "Number of foreign-owned firms",
+      "stat": "12,436 vs 1,125",
+      "year": 2021,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 45, Table 6.3",
+      "primary": "CSO / NISRA IDBR",
+      "note": "Foreign firms are a much larger population in the Republic, not just larger employers."
+    },
+    {
+      "id": "fdi-services-jobs",
+      "cluster": "macro",
+      "tags": [
+        "fdi",
+        "jobs"
+      ],
+      "claim": "Employment in foreign-owned services firms",
+      "stat": "311,000 vs 29,900",
+      "year": 2021,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 45",
+      "primary": "CSO / NISRA",
+      "note": "Services FDI is where most of the Republic's foreign employment growth happened."
+    },
+    {
+      "id": "early-years-enrolment",
+      "cluster": "education",
+      "tags": [
+        "enrolment"
+      ],
+      "claim": "Early years education enrolment, ages 3 to 5",
+      "stat": "93.2% vs 83.8%",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 48, Table 7.1",
+      "primary": "OECD regional education database",
+      "note": "Northern Ireland also fell behind the UK average of 98.1%."
+    },
+    {
+      "id": "enrolment-15-19",
+      "cluster": "education",
+      "tags": [
+        "enrolment"
+      ],
+      "claim": "Education enrolment, ages 15 to 19",
+      "stat": "93.9% vs 70.6%",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 48, Table 7.1",
+      "primary": "OECD regional education database",
+      "note": "Almost 30% of 15 to 19 year olds in Northern Ireland are not enrolled in education."
+    },
+    {
+      "id": "enrolment-20-29",
+      "cluster": "education",
+      "tags": [
+        "enrolment"
+      ],
+      "claim": "Education enrolment, ages 20 to 29",
+      "stat": "30.6% vs 16.9%",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 48, Table 7.1",
+      "primary": "OECD regional education database",
+      "note": "Enrolment in the Republic was almost twice Northern Ireland's in both 2018 and 2022."
+    },
+    {
+      "id": "early-school-leaving",
+      "cluster": "education",
+      "tags": [
+        "school"
+      ],
+      "claim": "Early school leaving, ages 18 to 24",
+      "stat": "3.7% vs 10.0%",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 48, Table 7.1",
+      "primary": "OECD regional education database",
+      "note": "Northern Ireland's rate rose from 9.4% in 2018 while the Republic's fell.",
+      "caveat": "The report's text gives 2.7% for the Republic in 2022; Table 7.1 shows 3.7%. The table figure is used here, and the discrepancy is unresolved in the source."
+    },
+    {
+      "id": "neet-rate",
+      "cluster": "education",
+      "tags": [
+        "neet",
+        "jobs"
+      ],
+      "claim": "Young people not in employment, education or training, ages 18 to 24",
+      "stat": "9.8% vs 12.4%",
+      "year": 2022,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 48, Table 7.1",
+      "primary": "OECD regional education database",
+      "note": "Northern Ireland's NEET rate was 2.6 points higher."
+    },
+    {
+      "id": "waiting-18-months",
+      "cluster": "health",
+      "tags": [
+        "waiting-lists"
+      ],
+      "claim": "People waiting more than 18 months for inpatient or outpatient care",
+      "stat": "12 vs 86 per 1,000 population",
+      "year": 2024,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 49, Table 7.2",
+      "primary": "NTPF / Department of Health Northern Ireland",
+      "note": "Long waits are the sharpest measured difference between the two health systems."
+    },
+    {
+      "id": "waiting-total",
+      "cluster": "health",
+      "tags": [
+        "waiting-lists"
+      ],
+      "claim": "Total inpatient and outpatient waiting list",
+      "stat": "128 vs 231 per 1,000 population",
+      "year": "March 2024",
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 49, Table 7.2",
+      "primary": "NTPF / Department of Health Northern Ireland",
+      "note": "Short waits are similar; the difference is almost entirely in waits over a year."
+    },
+    {
+      "id": "hospital-beds",
+      "cluster": "health",
+      "tags": [
+        "capacity"
+      ],
+      "claim": "Hospital beds per 1,000 population",
+      "stat": "2.83 vs 4.05",
+      "year": 2009,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 49",
+      "primary": "National Healthcare Statistics / Statista",
+      "note": "Northern Ireland's advantage narrowed because its bed numbers fell, not because Ireland's rose.",
+      "caveat": "Bed counts are a crude capacity measure and say nothing about staffing or community care."
+    },
+    {
+      "id": "infant-mortality",
+      "cluster": "health",
+      "tags": [
+        "mortality"
+      ],
+      "claim": "Infant mortality per 1,000 live births",
+      "stat": "2.8 vs 4.8 (UK 3.6)",
+      "year": 2021,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 50",
+      "primary": "CSO Vital Statistics / NISRA Registrar General",
+      "note": "The gap opened because Northern Ireland's rate rose while the Republic's and the UK's fell."
+    },
+    {
+      "id": "life-expectancy",
+      "cluster": "health",
+      "tags": [
+        "life-expectancy"
+      ],
+      "claim": "Life expectancy at birth",
+      "stat": "82.4 vs 80.4 years",
+      "year": 2021,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 50",
+      "primary": "OECD regional demography database",
+      "note": "Northern Ireland was roughly at the EU27 average; the Republic was above it."
+    },
+    {
+      "id": "life-expectancy-gender-gap",
+      "cluster": "health",
+      "tags": [
+        "life-expectancy"
+      ],
+      "claim": "Female minus male life expectancy",
+      "stat": "3.8 vs 3.9 years",
+      "year": 2021,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "esri-2025",
+      "ref": "p. 50",
+      "primary": "OECD regional demography database",
+      "note": "The gender gap is almost identical north and south, and smaller than the EU average of 5.7 years."
+    },
+    {
+      "id": "subvention-published-2023",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Published Northern Ireland subvention",
+      "stat": "£14.2 billion",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 12",
+      "primary": "ONS Country and Regional Public Sector Finances",
+      "note": "The ONS figure most often quoted in the debate, and the one the paper deconstructs.",
+      "caveat": "The ONS labels this an experimental statistic. It measures an accounting gap, not money spent in Northern Ireland."
+    },
+    {
+      "id": "subvention-components-2023",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Components of the 2023 Northern Ireland fiscal balance",
+      "stat": "revenue £21,773m; expenditure £35,993m; deficit £14,220m",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 12, Table 1",
+      "primary": "ONS",
+      "note": "Expenditure includes £5,613m of central UK spending allocated on a per-capita basis."
+    },
+    {
+      "id": "subvention-adjusted",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Inherited deficit after removing costs a united Ireland would not carry",
+      "stat": "£1.5 billion (about 10% of the published figure)",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 22, Table 2",
+      "primary": "Author's calculation from ONS data",
+      "note": "The adjustment removes UK pensions, allocated debt interest, most defence, and some central spending.",
+      "caveat": "This is the author's political and accounting judgment, not an official estimate. A different negotiation outcome produces a different number."
+    },
+    {
+      "id": "subvention-adjustments-table",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Total adjustments made to the published subvention",
+      "stat": "£12,773 million removed from a £14,220 million deficit",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 22, Table 2",
+      "primary": "Author's calculation from ONS data",
+      "note": "Pensions (£5,722m) and debt interest (£3,533m) are the two largest single adjustments."
+    },
+    {
+      "id": "pension-cost-ni",
+      "cluster": "fiscal",
+      "tags": [
+        "pensions"
+      ],
+      "claim": "Cost of public pension benefits paid to Northern Ireland residents",
+      "stat": "£5,722 million",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 15",
+      "primary": "ONS",
+      "note": "Includes £1.7bn of public sector occupational pensions and just over £4bn of state pensions."
+    },
+    {
+      "id": "debt-interest-allocation",
+      "cluster": "fiscal",
+      "tags": [
+        "debt"
+      ],
+      "claim": "Northern Ireland's allocated share of UK debt interest",
+      "stat": "£3,533 million",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 18",
+      "primary": "ONS",
+      "note": "Legally owed by the UK Treasury. The paper argues a united Ireland would have no liability for it."
+    },
+    {
+      "id": "defence-allocation",
+      "cluster": "fiscal",
+      "tags": [
+        "defence"
+      ],
+      "claim": "Northern Ireland's allocated share of UK defence spending",
+      "stat": "£1,567 million",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 19",
+      "primary": "ONS",
+      "note": "Almost none of it is spent in Northern Ireland; it includes a share of the nuclear weapons programme."
+    },
+    {
+      "id": "irish-defence-budget",
+      "cluster": "fiscal",
+      "tags": [
+        "defence"
+      ],
+      "claim": "Irish defence budget",
+      "stat": "€1.35 billion",
+      "year": 2024,
+      "geography": "Republic of Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 19",
+      "primary": "Irish government estimates",
+      "note": "Up from about €1bn in 2019. The 2022 Commission on Defence set options up to about €3bn."
+    },
+    {
+      "id": "defence-adjustment",
+      "cluster": "fiscal",
+      "tags": [
+        "defence"
+      ],
+      "claim": "Saving from not carrying UK defence costs, allowing for a £200m increase",
+      "stat": "£1,367 million",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 19",
+      "primary": "Author's calculation",
+      "note": "Even a significantly expanded Irish defence budget would cost far less than the UK allocation."
+    },
+    {
+      "id": "non-identified-expenditure",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Non-identified central UK expenditure allocated to Northern Ireland",
+      "stat": "£513 million, of which £177 million assumed not to transfer",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 19",
+      "primary": "ONS",
+      "note": "Central spending that cannot be broken down by region, allocated on a population basis."
+    },
+    {
+      "id": "outside-uk-expenditure",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention",
+        "eu"
+      ],
+      "claim": "UK expenditure outside the UK allocated to Northern Ireland",
+      "stat": "£711 million, reduced by £400 million",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 20",
+      "primary": "ONS",
+      "note": "Includes the UK's EU withdrawal contribution and diplomatic costs. A united Ireland's EU contribution would differ."
+    },
+    {
+      "id": "tax-underestimate-hq",
+      "cluster": "fiscal",
+      "tags": [
+        "tax"
+      ],
+      "claim": "Understatement of Northern Ireland tax revenue from head-office accounting",
+      "stat": "about £500 million a year",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 21",
+      "primary": "FitzGerald and Morgenroth estimate",
+      "note": "Corporation tax, capital gains tax and VAT are booked where companies are headquartered, mostly London."
+    },
+    {
+      "id": "central-services-tax",
+      "cluster": "fiscal",
+      "tags": [
+        "tax"
+      ],
+      "claim": "Tax revenue gained if central UK agency staff were based in Ireland",
+      "stat": "£265 million a year",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 21",
+      "primary": "Author's calculation",
+      "note": "Northern Ireland pays for central services but does not receive the income tax paid by their staff."
+    },
+    {
+      "id": "tomlinson-tax-effect",
+      "cluster": "fiscal",
+      "tags": [
+        "tax",
+        "wages"
+      ],
+      "claim": "Effect of moving Northern Ireland to the Irish tax and PRSI system",
+      "stat": "€769 million more revenue a year; low and middle earners €12 to €19 a week better off",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 21",
+      "primary": "Mike Tomlinson estimate",
+      "note": "The top 30% of earners would pay more; everyone below the 70th percentile would take home more.",
+      "caveat": "This models the current Irish system unchanged, not a designed system for a united Ireland."
+    },
+    {
+      "id": "accounting-adjustments",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Accounting adjustments in the Northern Ireland subvention",
+      "stat": "£2,057 million; average £821 million a year over five years",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 20",
+      "primary": "ONS",
+      "note": "Mainly capital depreciation and VAT refunds. The paper conservatively leaves them in."
+    },
+    {
+      "id": "year-one-cost-unity",
+      "cluster": "fiscal",
+      "tags": [
+        "cost-of-unity"
+      ],
+      "claim": "Modelled year-one cost of a united Ireland",
+      "stat": "€3 billion",
+      "year": 2023,
+      "geography": "Northern Ireland within a united Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 7",
+      "primary": "Author's model",
+      "note": "Combines the inherited deficit, €1bn of extra investment, and the first year of wage and pension convergence.",
+      "caveat": "A scenario, not a forecast. It assumes the UK pays pensions on a pro-rata basis and that growth responds to policy."
+    },
+    {
+      "id": "public-sector-pay-gap",
+      "cluster": "fiscal",
+      "tags": [
+        "wages",
+        "public-sector"
+      ],
+      "claim": "Public sector pay gap, North versus South",
+      "stat": "48% pay increase, 54% increase in cost",
+      "year": 2023,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 23",
+      "primary": "Author's estimate",
+      "note": "Equalising pay in one step would be highly inflationary in a regional economy, which is why the model phases it."
+    },
+    {
+      "id": "wage-equalisation-cost",
+      "cluster": "fiscal",
+      "tags": [
+        "wages",
+        "cost-of-unity"
+      ],
+      "claim": "Year-one cost of phasing public sector pay equalisation over 15 years",
+      "stat": "€152 million, rising by €152 million a year",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 25",
+      "primary": "Author's model",
+      "note": "Fifteen years is half the time Germany took to converge public sector pay after reunification."
+    },
+    {
+      "id": "pension-transfer-cost",
+      "cluster": "fiscal",
+      "tags": [
+        "pensions",
+        "cost-of-unity"
+      ],
+      "claim": "Annual increase in pension cost as liability transfers to Ireland",
+      "stat": "€115 million a year",
+      "year": 2023,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 25",
+      "primary": "Author's model",
+      "note": "Liability transfers in proportion to years of contributions paid to the UK, over up to 40 years."
+    },
+    {
+      "id": "year-one-burden",
+      "cluster": "fiscal",
+      "tags": [
+        "cost-of-unity"
+      ],
+      "claim": "Year-one cost as a share of united Ireland GNI*",
+      "stat": "less than 0.75%",
+      "year": 2023,
+      "geography": "United Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 27",
+      "primary": "Author's model",
+      "note": "Equivalent to about 1.8% of current combined tax revenue in the two jurisdictions."
+    },
+    {
+      "id": "current-tax-take",
+      "cluster": "fiscal",
+      "tags": [
+        "tax"
+      ],
+      "claim": "Current tax and PRSI revenue",
+      "stat": "€138 billion vs €26 billion",
+      "year": 2023,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 27",
+      "primary": "CSO / ONS",
+      "note": "The Republic's tax base is more than five times Northern Ireland's."
+    },
+    {
+      "id": "historic-growth",
+      "cluster": "macro",
+      "tags": [
+        "growth"
+      ],
+      "claim": "Real economic growth, 2000 to 2024",
+      "stat": "Northern Ireland about 30% (1.3% a year); Republic 71% (3.2% a year)",
+      "year": "2000-2024",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 29",
+      "primary": "Author's calculation from national accounts",
+      "note": "The Republic's figure uses GNI* to strip out multinational distortions."
+    },
+    {
+      "id": "path-a",
+      "cluster": "fiscal",
+      "tags": [
+        "cost-of-unity",
+        "growth"
+      ],
+      "claim": "Fiscal path A: 3% above recent growth",
+      "stat": "surplus by year 5; €6.7 billion surplus by year 10",
+      "year": "first decade",
+      "geography": "Northern Ireland within a united Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 31",
+      "primary": "Author's model",
+      "note": "Replicates the best Central European performers after EU accession.",
+      "caveat": "Path A is the optimistic case. It depends on policy change delivering growth that Northern Ireland has not had in 25 years."
+    },
+    {
+      "id": "path-b",
+      "cluster": "fiscal",
+      "tags": [
+        "cost-of-unity",
+        "growth"
+      ],
+      "claim": "Fiscal path B: 2% above recent growth",
+      "stat": "surplus by year 6; €3.6 billion surplus by year 10",
+      "year": "first decade",
+      "geography": "Northern Ireland within a united Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 31",
+      "primary": "Author's model",
+      "note": "The median Central European experience, with convergence over about 40 years."
+    },
+    {
+      "id": "path-c",
+      "cluster": "fiscal",
+      "tags": [
+        "cost-of-unity",
+        "growth"
+      ],
+      "claim": "Fiscal path C: 1% above recent growth",
+      "stat": "break-even in year 9",
+      "year": "first decade",
+      "geography": "Northern Ireland within a united Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 31",
+      "primary": "Author's model",
+      "note": "The slowest of the three scenarios still reaches break-even within a decade."
+    },
+    {
+      "id": "worst-case-pensions",
+      "cluster": "fiscal",
+      "tags": [
+        "cost-of-unity",
+        "pensions"
+      ],
+      "claim": "Break-even year if the UK pays no pensions at all",
+      "stat": "year 14 (1% growth), year 10 (2%), year 8 (3%)",
+      "year": "first decade plus",
+      "geography": "Northern Ireland within a united Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 32",
+      "primary": "Author's model",
+      "note": "The paper's stated worst case, which it argues is politically very unlikely."
+    },
+    {
+      "id": "inactivity-rate",
+      "cluster": "labour",
+      "tags": [
+        "inactivity"
+      ],
+      "claim": "Economic inactivity rate, ages 16 to 64",
+      "stat": "26.7%",
+      "year": 2024,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 10",
+      "primary": "NISRA Labour Force Survey",
+      "note": "People neither working nor seeking work. One of the highest rates of any UK region."
+    },
+    {
+      "id": "inactivity-reasons",
+      "cluster": "labour",
+      "tags": [
+        "inactivity"
+      ],
+      "claim": "Main reasons given for economic inactivity",
+      "stat": "43.5% disability or illness; 16.5% caring; 23.4% students",
+      "year": 2024,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 10",
+      "primary": "NISRA Labour Force Survey",
+      "note": "Health-related inactivity is the largest single reason, which matters for any claim about jobs."
+    },
+    {
+      "id": "universal-credit-work",
+      "cluster": "labour",
+      "tags": [
+        "welfare",
+        "jobs"
+      ],
+      "claim": "Universal Credit claimants who are in work",
+      "stat": "24%, with a further 24% seeking work",
+      "year": 2024,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 11",
+      "primary": "Department for Communities NI",
+      "note": "In-work poverty is a significant part of the benefit caseload, not a residual."
+    },
+    {
+      "id": "subvention-history",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention",
+        "history"
+      ],
+      "claim": "Northern Ireland fiscal deficit as a share of regional GDP",
+      "stat": "about 7% (1968), 18% (early 1970s), under 12% (1998), 25% (2009), about 20% before Covid",
+      "year": "1968-2024",
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 10",
+      "primary": "ONS / historical estimates",
+      "note": "The deficit is not a permanent feature: Northern Ireland ran a surplus at partition.",
+      "caveat": "These are estimates on changing definitions and price bases, not a consistent time series."
+    },
+    {
+      "id": "ni-1930s",
+      "cluster": "labour",
+      "tags": [
+        "history"
+      ],
+      "claim": "Northern Ireland in the late 1930s",
+      "stat": "20% unemployment; income just over half the UK average",
+      "year": "late 1930s",
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 10",
+      "primary": "Rowthorn (1981)",
+      "note": "The region was already the poorest in the UK before the modern conflict began."
+    },
+    {
+      "id": "eu-funding-ni",
+      "cluster": "eu",
+      "tags": [
+        "eu-access",
+        "history"
+      ],
+      "claim": "EU funding as a share of Northern Ireland GDP",
+      "stat": "about 8.4%",
+      "year": "2007-2013",
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 10",
+      "primary": "Budd (2015)",
+      "note": "Includes CAP subsidies and PEACE funding, both of which ended or changed with Brexit."
+    },
+    {
+      "id": "low-qualifications",
+      "cluster": "education",
+      "tags": [
+        "qualifications"
+      ],
+      "claim": "People aged 25 to 34 with only primary or lower secondary education",
+      "stat": "7.4% vs 18%",
+      "year": 2019,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 26",
+      "primary": "OECD / NISRA",
+      "note": "The gap is attributed mainly to much higher early school leaving in Northern Ireland."
+    },
+    {
+      "id": "post-secondary-qualifications",
+      "cluster": "education",
+      "tags": [
+        "qualifications"
+      ],
+      "claim": "People aged 25 to 29 with a post-secondary qualification",
+      "stat": "36% vs 11%; 66% vs 40% including university degrees",
+      "year": "recent",
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 26",
+      "primary": "OECD / CSO / NISRA",
+      "note": "The Republic's further education sector, especially Post Leaving Certificate courses, accounts for most of the gap."
+    },
+    {
+      "id": "grammar-school-share",
+      "cluster": "education",
+      "tags": [
+        "school"
+      ],
+      "claim": "Share of Northern Ireland pupils in grammar schools",
+      "stat": "44% in year 12; 63.3% in year 14",
+      "year": 2022,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 26",
+      "primary": "NISRA examination statistics",
+      "note": "The rising share reflects much higher early school leaving from non-grammar schools."
+    },
+    {
+      "id": "brain-drain",
+      "cluster": "demography",
+      "tags": [
+        "migration"
+      ],
+      "claim": "School leavers moving outside Northern Ireland to study",
+      "stat": "about 5,000 a year; over two-thirds do not return",
+      "year": "recent",
+      "geography": "Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 29",
+      "primary": "Author's review of NISRA data",
+      "note": "The paper also notes that 64% of Northern Ireland graduates who study in Britain remain there."
+    },
+    {
+      "id": "working-age-projections",
+      "cluster": "demography",
+      "tags": [
+        "population",
+        "ageing"
+      ],
+      "claim": "Projected working-age population growth",
+      "stat": "under 1% to 2028 vs 8.5% over 2021 to 2031",
+      "year": "2021-2031",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 29",
+      "primary": "NISRA / CSO projections",
+      "note": "The Republic's figure is the CSO's moderate growth scenario. Different projection vintages, so treat with care."
+    },
+    {
+      "id": "population-growth-recent",
+      "cluster": "demography",
+      "tags": [
+        "population",
+        "migration"
+      ],
+      "claim": "Republic of Ireland population growth",
+      "stat": "1.3% a year",
+      "year": "2016-2022",
+      "geography": "Republic of Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 29",
+      "primary": "CSO",
+      "note": "The model assumes Northern Ireland could sustain 1% working-age growth a year after unity."
+    },
+    {
+      "id": "fdi-per-capita-ratio",
+      "cluster": "macro",
+      "tags": [
+        "fdi"
+      ],
+      "claim": "Relative FDI job creation per head",
+      "stat": "the Republic performs 5 to 6.5 times better",
+      "year": "recent",
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 28",
+      "primary": "IDA / Invest NI data",
+      "note": "Even after adjusting for population size, the gap is large."
+    },
+    {
+      "id": "tourism-spend",
+      "cluster": "macro",
+      "tags": [
+        "tourism"
+      ],
+      "claim": "International visitor spending",
+      "stat": "€4,874m vs €672m; 4.3 times as many trips",
+      "year": 2019,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 28",
+      "primary": "Fáilte Ireland / Tourism NI",
+      "note": "Spending per trip is also much higher in the Republic, not just trip numbers."
+    },
+    {
+      "id": "tourism-gva",
+      "cluster": "macro",
+      "tags": [
+        "tourism"
+      ],
+      "claim": "Tourism gross value added",
+      "stat": "€13.8 billion vs €2.9 billion",
+      "year": 2019,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 28",
+      "primary": "CSO / NISRA tourism satellite accounts",
+      "note": "The all-island tourism industry is almost five times larger in the Republic."
+    },
+    {
+      "id": "debt-gni-effect",
+      "cluster": "fiscal",
+      "tags": [
+        "debt"
+      ],
+      "claim": "Effect on the Republic's debt ratio if it took on no UK debt",
+      "stat": "debt falls from 61% to 51% of GNI*",
+      "year": 2023,
+      "geography": "United Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 22",
+      "primary": "Author's calculation",
+      "note": "Because GNI* would rise by about 20% while debt stays static.",
+      "caveat": "This assumes no UK debt is transferred and no new borrowing for transition costs."
+    },
+    {
+      "id": "max-inherited-deficit",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention",
+        "pensions"
+      ],
+      "claim": "Maximum inherited deficit if the UK refuses to pay any pensions",
+      "stat": "£7.2 billion",
+      "year": 2023,
+      "geography": "Northern Ireland within a united Ireland",
+      "paper": "doyle-2026",
+      "ref": "p. 22",
+      "primary": "Author's calculation",
+      "note": "Just over half the published subvention, and still well below the £10bn to £14bn figures in public debate."
+    },
+    {
+      "id": "subvention-2019",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Published Northern Ireland subvention, 2019",
+      "stat": "£9.4 billion",
+      "year": 2019,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 7",
+      "primary": "ONS Net Public Balances Report",
+      "note": "The figure used in the earlier version of Doyle's analysis, before the post-Covid deficit rose."
+    },
+    {
+      "id": "subvention-adjusted-2021",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Inherited deficit after adjustment, 2019 data",
+      "stat": "about €2.8 billion",
+      "year": 2019,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 18",
+      "primary": "Author's calculation from ONS data",
+      "note": "The 2021 article's equivalent of the later £1.5bn figure, on a lower published subvention."
+    },
+    {
+      "id": "subvention-table-2019",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Components of the 2019 Northern Ireland fiscal balance",
+      "stat": "revenue £18,521m; expenditure £27,888m; deficit £9,367m",
+      "year": 2019,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 8, Table 1",
+      "primary": "ONS",
+      "note": "Identifiable expenditure was £21,807m; non-identifiable £2,105m."
+    },
+    {
+      "id": "pension-cost-2018",
+      "cluster": "fiscal",
+      "tags": [
+        "pensions"
+      ],
+      "claim": "Cost of pension benefits paid to Northern Ireland residents",
+      "stat": "£3.438 billion",
+      "year": 2018,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 11",
+      "primary": "ONS",
+      "note": "The pension bill rose from £3.4bn in 2018 to £5.7bn in 2023, largely with inflation and caseload."
+    },
+    {
+      "id": "debt-interest-2019",
+      "cluster": "fiscal",
+      "tags": [
+        "debt"
+      ],
+      "claim": "Allocated UK debt interest",
+      "stat": "£1.6 billion",
+      "year": 2019,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 13",
+      "primary": "ONS",
+      "note": "The paper argues there is no legal basis for a united Ireland to inherit this."
+    },
+    {
+      "id": "defence-allocation-2019",
+      "cluster": "fiscal",
+      "tags": [
+        "defence"
+      ],
+      "claim": "Allocated UK defence spending, 2019",
+      "stat": "£1.139 billion, against an Irish defence budget of about €1 billion",
+      "year": 2019,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 14",
+      "primary": "ONS / Irish government",
+      "note": "Includes the Trident nuclear programme and deployments in Iraq and Afghanistan."
+    },
+    {
+      "id": "defence-saving-2021",
+      "cluster": "fiscal",
+      "tags": [
+        "defence"
+      ],
+      "claim": "Saving from a 20% increase in Irish defence spending instead of UK allocation",
+      "stat": "£925 million",
+      "year": 2019,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 14",
+      "primary": "Author's calculation",
+      "note": "A more generous allowance than the later paper's £200m, so the saving is smaller."
+    },
+    {
+      "id": "outside-uk-2019",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention",
+        "eu"
+      ],
+      "claim": "UK expenditure outside the UK allocated to Northern Ireland, 2019",
+      "stat": "£765 million, reduced by £500 million",
+      "year": 2019,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 16",
+      "primary": "ONS",
+      "note": "Includes the UK's EU contribution, the Foreign Office and overseas aid."
+    },
+    {
+      "id": "accounting-adjustments-2019",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Accounting adjustments in the 2019 subvention",
+      "stat": "£3.2 billion, of which about £2 billion depreciation",
+      "year": 2019,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 15",
+      "primary": "ONS",
+      "note": "The combined effect of adjustments on both sides of the account was to raise the measured deficit by £873m."
+    },
+    {
+      "id": "deficit-history-2021",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention",
+        "history"
+      ],
+      "claim": "Northern Ireland deficit in constant 2014 prices",
+      "stat": "almost £1bn (1966); £4bn (1974); £5.5bn (1994); £11.5bn (2009); £9.4bn (2020)",
+      "year": "1966-2020",
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 4",
+      "primary": "ONS",
+      "note": "The deficit roughly quadrupled during the early Troubles and peaked after the financial crisis."
+    },
+    {
+      "id": "agriculture-employment",
+      "cluster": "labour",
+      "tags": [
+        "sectors"
+      ],
+      "claim": "Agriculture's share of employment relative to the UK",
+      "stat": "almost 2.5 times the UK average",
+      "year": 2021,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 5",
+      "primary": "Ulster University Competitiveness Scorecard",
+      "note": "A structural feature that shapes any trade agreement covering agri-food."
+    },
+    {
+      "id": "inactivity-2021",
+      "cluster": "labour",
+      "tags": [
+        "inactivity"
+      ],
+      "claim": "Economic inactivity rate, ages 16 to 64",
+      "stat": "27%, the highest of any UK region",
+      "year": 2021,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 5",
+      "primary": "ONS / NISRA",
+      "note": "The same underlying problem the 2026 article measures at 26.7%."
+    },
+    {
+      "id": "education-participation-2021",
+      "cluster": "education",
+      "tags": [
+        "enrolment"
+      ],
+      "claim": "15 to 19 year olds in full-time education or training",
+      "stat": "74% vs 93%",
+      "year": 2021,
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 6",
+      "primary": "Bergin and McGuinness",
+      "note": "An earlier vintage of the same gap the ESRI measures at 70.6% versus 93.9% in 2022."
+    },
+    {
+      "id": "benefit-reliance",
+      "cluster": "fiscal",
+      "tags": [
+        "welfare"
+      ],
+      "claim": "Working-age population receiving disability and income benefits",
+      "stat": "11% Employment and Support Allowance; 6% Disability Living Allowance; 5% Income Support or Jobseeker's Allowance",
+      "year": 2021,
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 6",
+      "primary": "Ulster University Competitiveness Scorecard",
+      "note": "Benefit receipt is high even where measured unemployment is low."
+    },
+    {
+      "id": "tax-base-2021",
+      "cluster": "fiscal",
+      "tags": [
+        "tax"
+      ],
+      "claim": "Tax revenue, 2021 article",
+      "stat": "about €59 billion vs €17 billion",
+      "year": 2019,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 19",
+      "primary": "CSO / ONS",
+      "note": "The same comparison five years earlier, before the Republic's corporation tax surge."
+    },
+    {
+      "id": "klc-growth-estimate",
+      "cluster": "macro",
+      "tags": [
+        "growth",
+        "models"
+      ],
+      "claim": "Growth in GDP per capita predicted by KLC Consulting",
+      "stat": "4% to 7.5%",
+      "year": "post-unity",
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 19",
+      "primary": "KLC Consulting (2015)",
+      "note": "This is a model result cited by Doyle, not an observed outcome."
+    },
+    {
+      "id": "tourism-revenue-2018",
+      "cluster": "macro",
+      "tags": [
+        "tourism"
+      ],
+      "claim": "International tourism revenue",
+      "stat": "€7.3 billion vs €1.4 billion",
+      "year": 2018,
+      "geography": "Republic of Ireland vs Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 19",
+      "primary": "Fáilte Ireland / Tourism NI",
+      "note": "A different measure from the 2026 tourism satellite account figures, so the totals are not directly comparable."
+    },
+    {
+      "id": "ida-jobs",
+      "cluster": "macro",
+      "tags": [
+        "fdi",
+        "jobs"
+      ],
+      "claim": "IDA Ireland job creation",
+      "stat": "21,800 new jobs in 2019; net increase of 9,000; base of about 250,000",
+      "year": 2019,
+      "geography": "Republic of Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 20",
+      "primary": "IDA Ireland annual report",
+      "note": "Over 2015 to 2019 there was a net increase of 56,000 jobs in IDA-supported companies."
+    },
+    {
+      "id": "invest-ni-jobs",
+      "cluster": "macro",
+      "tags": [
+        "fdi",
+        "jobs"
+      ],
+      "claim": "New jobs in internationally supported companies in Northern Ireland",
+      "stat": "8,700 over five years (gross)",
+      "year": "2015-2019",
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 20",
+      "primary": "Department for the Economy NI",
+      "note": "No job-loss breakdown was published, so this is a gross figure."
+    },
+    {
+      "id": "fdi-performance-ratio",
+      "cluster": "macro",
+      "tags": [
+        "fdi"
+      ],
+      "claim": "Northern Ireland FDI performance relative to the IDA",
+      "stat": "about 20% after adjusting for scale",
+      "year": "2015-2019",
+      "geography": "Northern Ireland vs Republic of Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 20",
+      "primary": "Author's calculation",
+      "note": "The comparison assumes similar churn rates north and south, which is an assumption rather than a measurement."
+    },
+    {
+      "id": "invest-ni-wage-quality",
+      "cluster": "macro",
+      "tags": [
+        "fdi",
+        "wages"
+      ],
+      "claim": "Invest NI-supported jobs paying above the private sector average",
+      "stat": "33% (2008 to 2011 audit)",
+      "year": "2008-2011",
+      "geography": "Northern Ireland",
+      "paper": "doyle-2021",
+      "ref": "p. 20",
+      "primary": "Government audit reported by The Detail",
+      "note": "A critical audit that also suggested almost zero net job creation in the period.",
+      "caveat": "An old and contested audit, cited to show that job numbers alone do not settle job quality."
+    },
+    {
+      "id": "hubner-long-run",
+      "cluster": "macro",
+      "tags": [
+        "models",
+        "growth"
+      ],
+      "claim": "Long-run GDP per capita effect of unification",
+      "stat": "+4% to +7.5% in Northern Ireland; +0.7% to +1.2% in the Republic",
+      "year": "long run",
+      "geography": "Northern Ireland and Republic of Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 8",
+      "primary": "KLC CGE model",
+      "note": "The central estimate range from the 2015 modelling exercise.",
+      "caveat": "A CGE model calibrated to 2009, not a forecast. The report's own reviewer warns against fixating on decimal points."
+    },
+    {
+      "id": "hubner-short-run",
+      "cluster": "macro",
+      "tags": [
+        "models",
+        "euro"
+      ],
+      "claim": "Short-run effect of euro adoption on Northern Ireland GDP per capita",
+      "stat": "+5%, fading back to trend within seven years",
+      "year": "short run",
+      "geography": "Northern Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 8",
+      "primary": "KLC CGE model",
+      "note": "Driven by the assumed devaluation from sterling to the euro at 2009 exchange rates.",
+      "caveat": "The exchange rate assumption is the most dated part of the model. Sterling-euro parity has moved a great deal since 2009."
+    },
+    {
+      "id": "hubner-trade-cost",
+      "cluster": "trade",
+      "tags": [
+        "models",
+        "border"
+      ],
+      "claim": "Cross-border trade cost reduction assumed in the model",
+      "stat": "5%",
+      "year": "model assumption",
+      "geography": "Northern Ireland and Republic of Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 11",
+      "primary": "KLC CGE model",
+      "note": "The report models a 5% cut in trading costs rather than the complete removal of a border."
+    },
+    {
+      "id": "hubner-government-cut",
+      "cluster": "fiscal",
+      "tags": [
+        "models"
+      ],
+      "claim": "Reduction in Northern Ireland government expenditure assumed in the model",
+      "stat": "2% a year",
+      "year": "model assumption",
+      "geography": "Northern Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 11",
+      "primary": "KLC CGE model",
+      "note": "Represents eliminating duplicated government functions, not a policy recommendation."
+    },
+    {
+      "id": "hubner-scenario-1",
+      "cluster": "macro",
+      "tags": [
+        "models",
+        "growth"
+      ],
+      "claim": "Scenario I: Northern Ireland GDP gain",
+      "stat": "€2.2bn in 2018, €8.8bn by 2025; all-island €15.8bn",
+      "year": "2018-2025",
+      "geography": "Northern Ireland and Republic of Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 61",
+      "primary": "KLC CGE model",
+      "note": "The most conservative scenario: the unified state pays the full existing deficit and gets no FDI boost."
+    },
+    {
+      "id": "hubner-scenario-2",
+      "cluster": "macro",
+      "tags": [
+        "models",
+        "growth"
+      ],
+      "claim": "Scenario II: gains with FDI-driven productivity convergence",
+      "stat": "Northern Ireland €11.27bn by 2025; Republic €18.5bn; all-island €31.2bn",
+      "year": "2018-2025",
+      "geography": "Northern Ireland and Republic of Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 64",
+      "primary": "KLC CGE model",
+      "note": "Assumes Northern Ireland productivity converges to the Republic's over 15 years."
+    },
+    {
+      "id": "hubner-scenario-3",
+      "cluster": "macro",
+      "tags": [
+        "models",
+        "growth"
+      ],
+      "claim": "Scenario III: gains with government savings reinvested",
+      "stat": "Northern Ireland €25.3bn by 2025; Republic €10.33bn; all-island €35.6bn",
+      "year": "2018-2025",
+      "geography": "Northern Ireland and Republic of Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 66",
+      "primary": "KLC CGE model",
+      "note": "The most expansionary scenario, and the source of the widely quoted €35.6bn figure."
+    },
+    {
+      "id": "hubner-gdp-per-capita",
+      "cluster": "macro",
+      "tags": [
+        "models",
+        "growth"
+      ],
+      "claim": "Scenario I change in Northern Ireland GDP per capita",
+      "stat": "+€1,199 in 2018 (5.1%); +€4,942 cumulative to 2025",
+      "year": "2018-2025",
+      "geography": "Northern Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 61, Table 6",
+      "primary": "KLC CGE model",
+      "note": "The per-capita gain declines each year as the one-off currency effect fades."
+    },
+    {
+      "id": "hubner-roi-cost",
+      "cluster": "trade",
+      "tags": [
+        "models",
+        "euro"
+      ],
+      "claim": "Effect of the changeover on Republic of Ireland exports to Northern Ireland",
+      "stat": "down 14.2%, or €210 million; average annual GDP about €400 million lower",
+      "year": 2018,
+      "geography": "Republic of Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 59",
+      "primary": "KLC CGE model",
+      "note": "A reminder that the model does not produce gains for everyone in every year."
+    },
+    {
+      "id": "hubner-export-growth",
+      "cluster": "trade",
+      "tags": [
+        "models",
+        "exports"
+      ],
+      "claim": "Northern Ireland export growth by destination",
+      "stat": "Great Britain +19.1%; rest of eurozone +19.1%; rest of world +19.2%; rest of EU +18.3%",
+      "year": 2018,
+      "geography": "Northern Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 69",
+      "primary": "KLC CGE model",
+      "note": "Trade with Britain accounts for 79% of the 2018 export gain, €5.2bn of €6.2bn."
+    },
+    {
+      "id": "hubner-import-growth",
+      "cluster": "trade",
+      "tags": [
+        "models",
+        "imports"
+      ],
+      "claim": "Increase in Northern Ireland imports from Great Britain",
+      "stat": "10.8%",
+      "year": 2018,
+      "geography": "Northern Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 70",
+      "primary": "KLC CGE model",
+      "note": "The largest percentage increase in imports came from the market whose prices rose most."
+    },
+    {
+      "id": "hubner-trade-creation",
+      "cluster": "trade",
+      "tags": [
+        "models",
+        "trade"
+      ],
+      "claim": "Net trade creation from unification",
+      "stat": "€9.6 billion in 2018, accumulating to €81.1 billion by 2025",
+      "year": "2018-2025",
+      "geography": "All-island",
+      "paper": "hubner-2015",
+      "ref": "p. 72",
+      "primary": "KLC CGE model",
+      "note": "Trade creation exceeds diversion in the model, though the Republic loses some exports to Northern Ireland."
+    },
+    {
+      "id": "hubner-accumulated-trade",
+      "cluster": "trade",
+      "tags": [
+        "models",
+        "trade"
+      ],
+      "claim": "Accumulated trade changes to 2025",
+      "stat": "NI exports to GB +€43.8bn; total NI exports +€49.4bn; NI imports from GB +€22.2bn",
+      "year": "2018-2025",
+      "geography": "Northern Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 73",
+      "primary": "KLC CGE model",
+      "note": "Accumulated over eight years, not annual figures."
+    },
+    {
+      "id": "hubner-activity-tax",
+      "cluster": "fiscal",
+      "tags": [
+        "models",
+        "tax"
+      ],
+      "claim": "Effect of activity tax harmonisation on Northern Ireland GDP",
+      "stat": "+€138.8 million in 2018; €1.2 billion cumulative by 2025",
+      "year": "2018-2025",
+      "geography": "Northern Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 46",
+      "primary": "KLC CGE model",
+      "note": "One component of the combined scenarios, isolated to show its separate effect."
+    },
+    {
+      "id": "hubner-commercial-tax",
+      "cluster": "fiscal",
+      "tags": [
+        "models",
+        "tax"
+      ],
+      "claim": "Effect of commercial tax harmonisation",
+      "stat": "commercial tax rates fall 12.3%; GDP +€449.3 million a year; €3.7 billion cumulative",
+      "year": "2018-2025",
+      "geography": "Northern Ireland",
+      "paper": "hubner-2015",
+      "ref": "p. 48",
+      "primary": "KLC CGE model",
+      "note": "The largest single tax component in the model."
+    },
+    {
+      "id": "sf-low-pay",
+      "cluster": "labour",
+      "tags": [
+        "wages",
+        "low-pay"
+      ],
+      "claim": "Northern Ireland workers earning below a living wage",
+      "stat": "about 20%",
+      "year": 2020,
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 5",
+      "primary": "Sinn Féin, citing NERI",
+      "advocacy": true,
+      "note": "A widely used figure in the low-pay debate, from a party document.",
+      "caveat": "Advocacy source. The underlying NERI research should be checked before relying on the number."
+    },
+    {
+      "id": "sf-gdp-uk",
+      "cluster": "macro",
+      "tags": [
+        "output"
+      ],
+      "claim": "Northern Ireland GDP per head relative to the UK",
+      "stat": "about 80%",
+      "year": 2018,
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 8",
+      "primary": "Sinn Féin, citing NISRA",
+      "advocacy": true,
+      "note": "Consistent with the wider finding that Northern Ireland is among the UK's weaker regions.",
+      "caveat": "Advocacy source. The comparison is with the UK average, not with the Republic."
+    },
+    {
+      "id": "sf-investment-rate",
+      "cluster": "macro",
+      "tags": [
+        "investment"
+      ],
+      "claim": "Gross capital formation as a share of GDP",
+      "stat": "14.3%",
+      "year": 2016,
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 9",
+      "primary": "Sinn Féin, citing NISRA / World Bank",
+      "advocacy": true,
+      "note": "Presented as evidence of under-investment relative to Britain and comparable small states.",
+      "caveat": "Advocacy source. The comparator set is not shown in the document."
+    },
+    {
+      "id": "sf-workless-households",
+      "cluster": "labour",
+      "tags": [
+        "jobs",
+        "welfare"
+      ],
+      "claim": "Workless households and employment rate",
+      "stat": "14% of households workless; employment rate 72%, 4 points below the UK",
+      "year": 2016,
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 9",
+      "primary": "Sinn Féin, citing JRF and ONS",
+      "advocacy": true,
+      "note": "A pre-pandemic snapshot of labour market weakness.",
+      "caveat": "Advocacy source, and the data are from 2016."
+    },
+    {
+      "id": "sf-covid-hit",
+      "cluster": "labour",
+      "tags": [
+        "jobs",
+        "covid"
+      ],
+      "claim": "Workers unemployed, furloughed or on self-employment support",
+      "stat": "36%",
+      "year": "August 2020",
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 9",
+      "primary": "Sinn Féin, citing UUEPC",
+      "advocacy": true,
+      "note": "A pandemic-era emergency measure, not a structural unemployment rate.",
+      "caveat": "Advocacy source. The figure mixes three different labour market states and cannot be compared with ordinary unemployment data."
+    },
+    {
+      "id": "sf-output-table",
+      "cluster": "macro",
+      "tags": [
+        "output",
+        "living-standards"
+      ],
+      "claim": "Output per capita, 2018",
+      "stat": "England £32,857; Scotland £29,660; Wales £23,866; Northern Ireland £25,981; Republic GNI* €40,637",
+      "year": 2018,
+      "geography": "UK nations and Republic of Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 9",
+      "primary": "Sinn Féin, citing ONS and CSO",
+      "advocacy": true,
+      "note": "Puts Northern Ireland's output in the context of the other UK nations.",
+      "caveat": "Advocacy source. Mixing sterling and euro without a stated exchange rate makes the ranking indicative only."
+    },
+    {
+      "id": "sf-border-gva",
+      "cluster": "regional",
+      "tags": [
+        "border",
+        "regional"
+      ],
+      "claim": "Border region productivity relative to averages",
+      "stat": "54% of the island average; 61% of the EU15 average",
+      "year": "recent",
+      "geography": "Irish border region",
+      "paper": "sinnfein-2020",
+      "ref": "p. 11",
+      "primary": "Sinn Féin, citing NERI",
+      "advocacy": true,
+      "note": "The southern border counties are among the weakest performers in the Republic.",
+      "caveat": "Advocacy source. The border region is defined differently on each side of the border."
+    },
+    {
+      "id": "sf-regional-gva",
+      "cluster": "regional",
+      "tags": [
+        "regional",
+        "output"
+      ],
+      "claim": "Gross value added per capita as a share of the EU15 average",
+      "stat": "Dublin 208.6%; Belfast 136.8%; Republic 128.0%; Northern Ireland 75.0%; border 60.5%",
+      "year": 2014,
+      "geography": "Irish and Northern Ireland sub-regions",
+      "paper": "sinnfein-2020",
+      "ref": "p. 12",
+      "primary": "Sinn Féin, citing CSO and ONS",
+      "advocacy": true,
+      "note": "Shows how much of the island's output is concentrated in Dublin and Belfast.",
+      "caveat": "Advocacy source. The sub-regions are not directly comparable units, and 2014 is the latest year shown."
+    },
+    {
+      "id": "sf-cross-border-workers",
+      "cluster": "labour",
+      "tags": [
+        "border",
+        "jobs"
+      ],
+      "claim": "People crossing the border for work",
+      "stat": "between 23,000 and 30,000",
+      "year": "recent",
+      "geography": "Ireland, north and south",
+      "paper": "sinnfein-2020",
+      "ref": "p. 13",
+      "primary": "Sinn Féin, no primary source given",
+      "advocacy": true,
+      "note": "A wide range, which the document does not reconcile.",
+      "caveat": "Advocacy source with no cited primary study for the range."
+    },
+    {
+      "id": "sf-hubner-estimate",
+      "cluster": "macro",
+      "tags": [
+        "models",
+        "growth"
+      ],
+      "claim": "Output boost attributed to Hübner's modelling",
+      "stat": "€36 billion in the first decade; €23.5 billion in the post-Brexit version",
+      "year": 2020,
+      "geography": "All-island",
+      "paper": "sinnfein-2020",
+      "ref": "p. 13",
+      "primary": "Sinn Féin, citing Hübner",
+      "advocacy": true,
+      "note": "A party summary of the modelling, not the model's own presentation of its scenarios.",
+      "caveat": "Advocacy source. The figures correspond to the most expansionary scenario and are accumulated over a decade; the Hübner report itself warns against treating them as forecasts."
+    },
+    {
+      "id": "sf-ni-exports-south",
+      "cluster": "trade",
+      "tags": [
+        "trade"
+      ],
+      "claim": "Northern Ireland goods and services exported to the Republic",
+      "stat": "£4.2 billion",
+      "year": 2018,
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 15",
+      "primary": "Sinn Féin, citing NISRA",
+      "advocacy": true,
+      "note": "Described as the largest non-British export market for Northern Ireland firms."
+    },
+    {
+      "id": "sf-cross-border-trade",
+      "cluster": "trade",
+      "tags": [
+        "trade",
+        "border"
+      ],
+      "claim": "Total cross-border goods and services trade",
+      "stat": "€7.384 billion: €4.725 billion north to south, €2.659 billion south to north",
+      "year": 2018,
+      "geography": "Ireland, north and south",
+      "paper": "sinnfein-2020",
+      "ref": "p. 15",
+      "primary": "Sinn Féin, citing CSO and NISRA",
+      "advocacy": true,
+      "note": "Two different statistical systems, combined by the document."
+    },
+    {
+      "id": "sf-brexit-trade",
+      "cluster": "eu",
+      "tags": [
+        "brexit",
+        "trade"
+      ],
+      "claim": "Estimated fall in EU-UK trade flows under a free trade agreement",
+      "stat": "goods up to 40%; services up to 60%",
+      "year": 2020,
+      "geography": "EU and UK",
+      "paper": "sinnfein-2020",
+      "ref": "p. 15",
+      "primary": "Sinn Féin, citing trade studies",
+      "advocacy": true,
+      "note": "These were projections made before the Trade and Cooperation Agreement took effect.",
+      "caveat": "Advocacy source. The estimates are pre-agreement projections and the realised outcome has been different in scale and composition."
+    },
+    {
+      "id": "sf-sme-trade",
+      "cluster": "trade",
+      "tags": [
+        "sme",
+        "border"
+      ],
+      "claim": "Cross-border trade by small and medium enterprises",
+      "stat": "£6.5 billion",
+      "year": 2018,
+      "geography": "Ireland, north and south",
+      "paper": "sinnfein-2020",
+      "ref": "p. 16",
+      "primary": "Sinn Féin, no primary source given",
+      "advocacy": true,
+      "note": "Presented as an all-time high, but the measure is not defined in the document.",
+      "caveat": "Advocacy source. The definition of SME and the data source are not given."
+    },
+    {
+      "id": "sf-business-count",
+      "cluster": "trade",
+      "tags": [
+        "sme",
+        "trade"
+      ],
+      "claim": "Businesses trading from Northern Ireland",
+      "stat": "8,631 to the Republic vs 8,147 to Great Britain",
+      "year": 2018,
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 16",
+      "primary": "Sinn Féin, citing NISRA",
+      "advocacy": true,
+      "note": "More firms trade south than east, even though the eastward trade is worth much more."
+    },
+    {
+      "id": "sf-intermediate-goods",
+      "cluster": "trade",
+      "tags": [
+        "border",
+        "supply-chains"
+      ],
+      "claim": "Cross-border trade that is trade in intermediate goods",
+      "stat": "about 39%",
+      "year": 2018,
+      "geography": "Ireland, north and south",
+      "paper": "sinnfein-2020",
+      "ref": "p. 16",
+      "primary": "Sinn Féin, no primary source given",
+      "advocacy": true,
+      "note": "Used to argue that north-south and east-west trade are linked rather than substitutes."
+    },
+    {
+      "id": "sf-gb-sales-decline",
+      "cluster": "trade",
+      "tags": [
+        "brexit",
+        "trade"
+      ],
+      "claim": "Northern Ireland external sales to Great Britain",
+      "stat": "down 9.3%; total exports £11.2bn vs £10.6bn to Britain",
+      "year": 2018,
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 17",
+      "primary": "Sinn Féin, citing NISRA",
+      "advocacy": true,
+      "note": "The first year in the survey series in which exports outside Britain exceeded exports to Britain."
+    },
+    {
+      "id": "sf-emissions",
+      "cluster": "energy",
+      "tags": [
+        "emissions",
+        "climate"
+      ],
+      "claim": "Carbon dioxide emissions on the island of Ireland",
+      "stat": "80 million tonnes",
+      "year": 2017,
+      "geography": "All-island",
+      "paper": "sinnfein-2020",
+      "ref": "p. 19",
+      "primary": "Sinn Féin, citing EPA and NAEI",
+      "advocacy": true,
+      "note": "The document pairs this with the IPCC's net-zero-by-2050 target.",
+      "caveat": "Advocacy source. Territory and gas coverage differ between the two inventories, so the combined total is approximate."
+    },
+    {
+      "id": "sf-subvention-estimate",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Sinn Féin's estimate of the post-unity subvention",
+      "stat": "£2.5 billion to £6 billion; 1.3% to 3% of GNI*",
+      "year": 2019,
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 20",
+      "primary": "Sinn Féin calculation",
+      "advocacy": true,
+      "note": "The party's central claim in the document: the real cost is a fraction of the £10bn headline.",
+      "caveat": "Advocacy source. The range is wide, the calculation removes defence and debt costs without negotiation, and the later peer-reviewed work reaches a different figure (£1.5bn) by a different route."
+    },
+    {
+      "id": "sf-german-precedent",
+      "cluster": "eu",
+      "tags": [
+        "germany",
+        "convergence"
+      ],
+      "claim": "East German GDP per capita relative to West Germany",
+      "stat": "43% in 1991; 71% by 2008",
+      "year": "1991-2008",
+      "geography": "Germany",
+      "paper": "sinnfein-2020",
+      "ref": "p. 21",
+      "primary": "Sinn Féin, citing Seong-Joon and Wrobel",
+      "advocacy": true,
+      "note": "Used as the precedent for a long transition rather than rapid convergence.",
+      "caveat": "Advocacy source. German reunification involved a currency union at a political exchange rate and very large fiscal transfers, which the document does not cost."
+    },
+    {
+      "id": "sf-non-identifiable",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention",
+        "defence",
+        "debt"
+      ],
+      "claim": "Composition of non-identifiable spending allocated to Northern Ireland",
+      "stat": "gross £3.126bn, including £1.12bn military and £1.6bn debt; 87% of the total",
+      "year": "2018-2019",
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 24",
+      "primary": "Sinn Féin, citing ONS and HM Treasury",
+      "advocacy": true,
+      "note": "The arithmetic behind the party's claim that most non-identifiable spending would not follow unity."
+    },
+    {
+      "id": "sf-provisional-subvention",
+      "cluster": "fiscal",
+      "tags": [
+        "subvention"
+      ],
+      "claim": "Sinn Féin's step-by-step subvention calculation",
+      "stat": "identifiable spending £21.807bn; indicative subvention £3.3bn; provisional £6.5bn",
+      "year": "2018-2019",
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 25",
+      "primary": "Sinn Féin calculation from ONS data",
+      "advocacy": true,
+      "note": "The intermediate steps are useful for understanding how the headline figure is built, even where the conclusion is contested."
+    },
+    {
+      "id": "sf-gos-share",
+      "cluster": "fiscal",
+      "tags": [
+        "tax"
+      ],
+      "claim": "Northern Ireland share of UK gross operating surplus and corporation tax",
+      "stat": "2.3% of UK gross operating surplus (2012) vs 1.4% of corporation tax (2016)",
+      "year": "2012-2016",
+      "geography": "Northern Ireland",
+      "paper": "sinnfein-2020",
+      "ref": "p. 25",
+      "primary": "Sinn Féin, citing ONS",
+      "advocacy": true,
+      "note": "The mismatch is the basis for the £500m tax-underestimate claim."
+    }
+  ]
+}

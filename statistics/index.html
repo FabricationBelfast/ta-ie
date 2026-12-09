@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Statistics | Tá.ie</title>
+<meta name="description" content="Ten-fact listicles on the economics of a united Ireland, sourced to papers, page numbers and official data.">
+<link rel="canonical" href="https://xn--t-ufa.ie/statistics/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Statistics">
+<meta property="og:description" content="Ten-fact listicles on the economics of a united Ireland, sourced to papers, page numbers and official data.">
+<meta property="og:url" content="https://xn--t-ufa.ie/statistics/">
+<style>
+  :root {
+    --ink: #2d2a24;
+    --muted: #5c5546;
+    --faint: #6f6757;
+    --paper: #f7f4ee;
+    --card: #fffdf7;
+    --line: #e5decf;
+    --green: #174a2e;
+    --green-dark: #123c25;
+    --wash: #ece5d6;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  a { color: var(--green); }
+  a:focus-visible, summary:focus-visible {
+    outline: 2px solid #9ab894;
+    outline-offset: 2px;
+  }
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--green);
+    color: #fff;
+    padding: 10px 16px;
+    z-index: 10;
+  }
+  .skip:focus { left: 12px; top: 12px; }
+  header.site {
+    border-bottom: 1px solid var(--line);
+    background: #fbf8f1;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  header.site .wrap {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 18px;
+    padding-bottom: 14px;
+  }
+  .brand {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 0.3px;
+    color: var(--green);
+  }
+  .brand a { text-decoration: none; color: inherit; }
+  .section-name {
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  main { padding: 34px 0 10px; }
+  .crumbs {
+    margin: 0 0 18px;
+    font-size: 13px;
+    color: var(--faint);
+  }
+  .crumbs a { text-decoration: none; border-bottom: 1px solid #c9d8c1; }
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 5vw, 40px);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    color: var(--green);
+  }
+  .standfirst {
+    margin: 0 0 22px;
+    font-size: 20px;
+    line-height: 1.45;
+    color: #4a453a;
+  }
+  .intro { margin: 0 0 30px; }
+  .facts {
+    list-style: none;
+    counter-reset: fact;
+    margin: 0;
+    padding: 0;
+  }
+  .fact {
+    counter-increment: fact;
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px 22px 18px 66px;
+    margin: 0 0 16px;
+  }
+  .fact::before {
+    content: counter(fact, decimal-leading-zero);
+    position: absolute;
+    left: 20px;
+    top: 22px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #6f8f68;
+    font-variant-numeric: tabular-nums;
+  }
+  .fact h2 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    line-height: 1.35;
+  }
+  .fact .stat {
+    margin: 0 0 6px;
+    font-size: 25px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .fact .meta {
+    margin: 0 0 10px;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    color: var(--faint);
+  }
+  .fact .note { margin: 0 0 10px; }
+  .fact .source {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .fact .caveat {
+    margin: 10px 0 0;
+    padding: 10px 12px;
+    background: #fbf6ea;
+    border-left: 3px solid #d8c79a;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #5c5443;
+  }
+  .tag {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: #f0e6cf;
+    color: #7a5d18;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: 1px;
+  }
+  .block {
+    margin: 34px 0 0;
+    padding: 24px 26px;
+    background: #f1efe6;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+  }
+  .block h2 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .block p { margin: 0; }
+  .outro { margin: 26px 0 0; }
+  .related {
+    margin: 40px 0 0;
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+  }
+  .related h2 {
+    margin: 0 0 12px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .related ul { margin: 0; padding: 0; list-style: none; }
+  .related li { margin: 0 0 9px; }
+  .related a { text-decoration: none; border-bottom: 1px solid #c9d8c1; }
+  footer.site {
+    margin-top: 46px;
+    border-top: 1px solid var(--line);
+    padding: 22px 0 40px;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  footer.site p { margin: 0 0 8px; }
+  .hub-group { margin: 0 0 30px; }
+  .hub-group h2 {
+    margin: 0 0 10px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 7px;
+  }
+  .hub-group ul { margin: 0; padding: 0; list-style: none; }
+  .hub-group li { margin: 0 0 12px; }
+  .hub-group a { font-weight: 600; text-decoration: none; }
+  .hub-group a:hover { text-decoration: underline; }
+  .hub-group .hub-desc { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
+  .method h2 { margin: 30px 0 8px; font-size: 21px; color: var(--green); }
+  .method h3 { margin: 22px 0 6px; font-size: 17px; }
+  .method ul { padding-left: 22px; }
+  .method li { margin: 0 0 6px; }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .fact { padding: 20px 18px 16px 18px; }
+    .fact::before { position: static; display: block; margin-bottom: 6px; }
+    .fact .stat { font-size: 22px; }
+    .block { padding: 20px; }
+  }
+  @media print {
+    body { background: #fff; }
+    .fact, .block { break-inside: avoid; }
+    .related, footer.site .noprint { display: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <p class="brand"><a href="/">Tá.ie</a></p>
+    <p class="section-name">Statistics</p>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <h1>Statistics</h1>
+    <p class="standfirst">Every listicle, grouped by subject. Each page selects ten facts from the same source bank and shows the page reference for each one.</p>
+    <p class="intro">These pages are written for readers who want the numbers behind the unity debate without the campaign framing. Each one names the paper, the page and the underlying data. <a href="methodology.html">How the facts were selected</a>.</p>
+    <section class="hub-group">
+      <h2>Macro economy</h2>
+      <ul>
+        <li><a href="living-standards-united-ireland/">10 statistics on living standards in a united Ireland</a><p class="hub-desc">The gap between the two economies is real, but its size depends almost entirely on which measure you use.</p></li>
+        <li><a href="productivity-gap-numbers/">The North-South productivity gap in 10 numbers</a><p class="hub-desc">Productivity is the underlying gap that drives almost every other economic difference on the island.</p></li>
+        <li><a href="fdi-north-south/">Foreign investment north and south: 10 statistics</a><p class="hub-desc">Foreign-owned firms are the single largest structural difference between the two economies.</p></li>
+        <li><a href="growth-dividend-unity/">What economic models say unity would add: 10 figures</a><p class="hub-desc">The models agree that unity would help Northern Ireland more than the Republic. They disagree by a factor of five on how much.</p></li>
+        <li><a href="wages-across-border/">Wages and take-home pay across the border: 10 facts</a><p class="hub-desc">Gross wages are about a third higher in the Republic. Take-home pay is a different and smaller gap.</p></li>
+      </ul>
+    </section>
+    <section class="hub-group">
+      <h2>Public finances</h2>
+      <ul>
+        <li><a href="subvention-10-numbers/">The subvention, in 10 numbers</a><p class="hub-desc">The £14 billion subvention is an accounting gap, not a bill that would arrive on day one of a united Ireland.</p></li>
+        <li><a href="cost-of-unity-first-decade/">The first decade of a united Ireland: 10 fiscal projections</a><p class="hub-desc">Under all three published growth paths, the inherited deficit closes within a decade.</p></li>
+        <li><a href="tax-north-south/">Tax north and south: 10 statistics</a><p class="hub-desc">The Republic raises far more tax per person, and the difference is concentrated in two taxes.</p></li>
+        <li><a href="public-spending-priorities/">What the two governments spend money on: 10 comparisons</a><p class="hub-desc">Northern Ireland spends more per person overall but less on health and capital investment.</p></li>
+        <li><a href="pensions-debt-unity/">Pensions and national debt in a united Ireland: 10 facts</a><p class="hub-desc">Pensions and debt are the two largest items in the subvention, and the two most likely to be negotiated rather than inherited.</p></li>
+        <li><a href="defence-diplomacy-subvention/">Defence, diplomacy and the subvention: 10 numbers</a><p class="hub-desc">A large slice of the subvention pays for things that are not in Northern Ireland at all.</p></li>
+        <li><a href="subvention-history/">A century of the subvention: 10 figures</a><p class="hub-desc">The subvention is not a permanent fact of Northern Ireland&#39;s economy. It is a product of a century of divergence.</p></li>
+        <li><a href="deconstructing-14-billion/">Deconstructing the £14 billion subvention: 10 figures</a><p class="hub-desc">The most quoted number in the unity debate is an accounting residual, and it is not designed to answer the question people use it for.</p></li>
+      </ul>
+    </section>
+    <section class="hub-group">
+      <h2>Trade and border</h2>
+      <ul>
+        <li><a href="cross-border-trade-statistics/">Cross-border trade: 10 statistics</a><p class="hub-desc">North-south trade has grown steadily, and it is still smaller than the trade each side does with Britain.</p></li>
+        <li><a href="ni-trade-realignment/">How Northern Ireland&#39;s trade has shifted: 10 numbers</a><p class="hub-desc">Northern Ireland&#39;s trade has turned south and away from Britain, and the change is largest in services.</p></li>
+        <li><a href="small-firms-border/">Small firms and the border: 10 facts</a><p class="hub-desc">More Northern Ireland firms trade south than trade to Britain, but the average southward trade is much smaller.</p></li>
+      </ul>
+    </section>
+    <section class="hub-group">
+      <h2>Labour market</h2>
+      <ul>
+        <li><a href="jobs-united-ireland/">Work and joblessness in Northern Ireland: 10 statistics</a><p class="hub-desc">Northern Ireland&#39;s problem is not unemployment. It is inactivity and the quality of the jobs it has.</p></li>
+        <li><a href="low-pay-wage-gaps/">Low pay and job quality in Northern Ireland: 10 numbers</a><p class="hub-desc">Northern Ireland has more low-paid jobs than the Republic, and the difference is structural rather than seasonal.</p></li>
+      </ul>
+    </section>
+    <section class="hub-group">
+      <h2>Demographics</h2>
+      <ul>
+        <li><a href="population-migration-statistics/">Population, migration and ageing: the statistics</a><p class="hub-desc">The Republic&#39;s population is growing faster and is younger, and migration is the main reason.</p></li>
+      </ul>
+    </section>
+    <section class="hub-group">
+      <h2>Health</h2>
+      <ul>
+        <li><a href="health-spending-facts/">Health spending north and south: 10 facts</a><p class="hub-desc">The Republic spends more on health per person, and the north has far longer waits.</p></li>
+      </ul>
+    </section>
+    <section class="hub-group">
+      <h2>Education</h2>
+      <ul>
+        <li><a href="education-outcomes/">Education outcomes north and south: 10 statistics</a><p class="hub-desc">Northern Ireland&#39;s education system produces fewer qualifications at every stage after the early years.</p></li>
+      </ul>
+    </section>
+    <section class="hub-group">
+      <h2>Regional</h2>
+      <ul>
+        <li><a href="regional-inequality-island/">Regional inequality and the border economy: 10 numbers</a><p class="hub-desc">The island has two successful capitals and a large periphery, in both jurisdictions.</p></li>
+      </ul>
+    </section>
+    <section class="hub-group">
+      <h2>EU and international</h2>
+      <ul>
+        <li><a href="united-ireland-eu-figures/">A united Ireland in the EU: the figures</a><p class="hub-desc">The EU is the strongest structural argument for unity, and the hardest part to cost.</p></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><a href="methodology.html">Methodology and sources</a></p>
+    <p class="noprint">Corrections: <a href="mailto:info@fabricationbelfast.com">info@fabricationbelfast.com</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
