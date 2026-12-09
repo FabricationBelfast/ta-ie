@@ -1,10 +1,56 @@
 {
   "papers": [
     {
-      "title": "The Projected Public Finances of the Early Years of a United Ireland",
-      "author": "All-Island Economy (DCU & Ulster University)",
+      "title": "Modeling Irish Unification",
+      "author": "Kurt Hübner, Renger van Nieuwkoop & Yuri Tricys",
+      "date": "2015",
+      "url": "https://cain.ulster.ac.uk/issues/unification/hubner_2015-08.pdf"
+    },
+    {
+      "title": "Why the 'subvention' does not matter: Northern Ireland and the all-Ireland economy",
+      "author": "John Doyle",
+      "date": "2021",
+      "url": "https://doras.dcu.ie/28451/"
+    },
+    {
+      "title": "Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention",
+      "author": "John Doyle",
+      "date": "2026",
+      "url": "https://muse.jhu.edu/article/994218"
+    },
+    {
+      "title": "Economic Benefits of a United Ireland",
+      "author": "Sinn Féin",
+      "date": "2020",
+      "url": "https://sinnfein.ie/wp-content/uploads/2025/04/Economic_Benefits_of_a_United_Ireland3.pdf"
+    },
+    {
+      "title": "Economic Overview of Ireland and Northern Ireland",
+      "author": "Adele Bergin, Seamus McGuinness & Conor Banahan",
       "date": "2025",
-      "url": "https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf"
+      "url": "https://www.esri.ie/system/files/publications/RS203.pdf"
+    },
+    {
+      "title": "The All-Island Economy: Making Sense of the Wider Picture",
+      "author": "John Doyle & Eoin Magennis",
+      "date": "2026",
+      "url": "https://muse.jhu.edu/article/994241"
+    },
+    {
+      "title": "For and Against a United Ireland",
+      "author": "Fintan O'Toole & Sam McBride",
+      "date": "2025",
+      "url": "https://shop.ria.ie/en-us/products/for-and-against-a-united-ireland"
+    },
+    {
+      "title": "Country and regional public sector finances",
+      "author": "Office for National Statistics (ONS)",
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/countryandregionalpublicsectorfinancesrevenuetables"
+    },
+    {
+      "title": "Northern Ireland Economic Trade Statistics",
+      "author": "Northern Ireland Statistics and Research Agency (NISRA)",
+      "url": "https://www.nisra.gov.uk/statistics/business/ni-economic-trade"
     }
   ],
   "contae_an_chabháin": {
