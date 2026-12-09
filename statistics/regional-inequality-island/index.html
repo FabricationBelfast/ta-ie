@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regional inequality and the border economy: 10 numbers | Tá.ie</title>
+<meta name="description" content="How output and income are distributed between Dublin, Belfast and the border region, in both jurisdictions.">
+<link rel="canonical" href="https://xn--t-ufa.ie/statistics/regional-inequality-island/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Regional inequality and the border economy: 10 numbers">
+<meta property="og:description" content="How output and income are distributed between Dublin, Belfast and the border region, in both jurisdictions.">
+<meta property="og:url" content="https://xn--t-ufa.ie/statistics/regional-inequality-island/">
+<style>
+  :root {
+    --ink: #2d2a24;
+    --muted: #5c5546;
+    --faint: #6f6757;
+    --paper: #f7f4ee;
+    --card: #fffdf7;
+    --line: #e5decf;
+    --green: #174a2e;
+    --green-dark: #123c25;
+    --wash: #ece5d6;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  a { color: var(--green); }
+  a:focus-visible, summary:focus-visible {
+    outline: 2px solid #9ab894;
+    outline-offset: 2px;
+  }
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--green);
+    color: #fff;
+    padding: 10px 16px;
+    z-index: 10;
+  }
+  .skip:focus { left: 12px; top: 12px; }
+  header.site {
+    border-bottom: 1px solid var(--line);
+    background: #fbf8f1;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  header.site .wrap {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 18px;
+    padding-bottom: 14px;
+  }
+  .brand {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 0.3px;
+    color: var(--green);
+  }
+  .brand a { text-decoration: none; color: inherit; }
+  .section-name {
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  main { padding: 34px 0 10px; }
+  .crumbs {
+    margin: 0 0 18px;
+    font-size: 13px;
+    color: var(--faint);
+  }
+  .crumbs a { text-decoration: none; border-bottom: 1px solid #c9d8c1; }
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 5vw, 40px);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    color: var(--green);
+  }
+  .standfirst {
+    margin: 0 0 22px;
+    font-size: 20px;
+    line-height: 1.45;
+    color: #4a453a;
+  }
+  .intro { margin: 0 0 30px; }
+  .facts {
+    list-style: none;
+    counter-reset: fact;
+    margin: 0;
+    padding: 0;
+  }
+  .fact {
+    counter-increment: fact;
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px 22px 18px 66px;
+    margin: 0 0 16px;
+  }
+  .fact::before {
+    content: counter(fact, decimal-leading-zero);
+    position: absolute;
+    left: 20px;
+    top: 22px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #6f8f68;
+    font-variant-numeric: tabular-nums;
+  }
+  .fact h2 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    line-height: 1.35;
+  }
+  .fact .stat {
+    margin: 0 0 6px;
+    font-size: 25px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .fact .meta {
+    margin: 0 0 10px;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    color: var(--faint);
+  }
+  .fact .note { margin: 0 0 10px; }
+  .fact .source {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .fact .caveat {
+    margin: 10px 0 0;
+    padding: 10px 12px;
+    background: #fbf6ea;
+    border-left: 3px solid #d8c79a;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #5c5443;
+  }
+  .tag {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: #f0e6cf;
+    color: #7a5d18;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: 1px;
+  }
+  .block {
+    margin: 34px 0 0;
+    padding: 24px 26px;
+    background: #f1efe6;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+  }
+  .block h2 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .block p { margin: 0; }
+  .outro { margin: 26px 0 0; }
+  .related {
+    margin: 40px 0 0;
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+  }
+  .related h2 {
+    margin: 0 0 12px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .related ul { margin: 0; padding: 0; list-style: none; }
+  .related li { margin: 0 0 9px; }
+  .related a { text-decoration: none; border-bottom: 1px solid #c9d8c1; }
+  footer.site {
+    margin-top: 46px;
+    border-top: 1px solid var(--line);
+    padding: 22px 0 40px;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  footer.site p { margin: 0 0 8px; }
+  .hub-group { margin: 0 0 30px; }
+  .hub-group h2 {
+    margin: 0 0 10px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 7px;
+  }
+  .hub-group ul { margin: 0; padding: 0; list-style: none; }
+  .hub-group li { margin: 0 0 12px; }
+  .hub-group a { font-weight: 600; text-decoration: none; }
+  .hub-group a:hover { text-decoration: underline; }
+  .hub-group .hub-desc { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
+  .method h2 { margin: 30px 0 8px; font-size: 21px; color: var(--green); }
+  .method h3 { margin: 22px 0 6px; font-size: 17px; }
+  .method ul { padding-left: 22px; }
+  .method li { margin: 0 0 6px; }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .fact { padding: 20px 18px 16px 18px; }
+    .fact::before { position: static; display: block; margin-bottom: 6px; }
+    .fact .stat { font-size: 22px; }
+    .block { padding: 20px; }
+  }
+  @media print {
+    body { background: #fff; }
+    .fact, .block { break-inside: avoid; }
+    .related, footer.site .noprint { display: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <p class="brand"><a href="/">Tá.ie</a></p>
+    <p class="section-name">Statistics</p>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <p class="crumbs"><a href="../">Statistics</a></p>
+    <h1>Regional inequality and the border economy: 10 numbers</h1>
+    <p class="standfirst">The island has two successful capitals and a large periphery, in both jurisdictions.</p>
+    <p class="intro">The unity debate often compares two national averages. The regional data show a more complicated picture: both jurisdictions are internally unequal, and the border region underperforms on both sides. These figures set out the pattern.</p>
+    <ol class="facts">
+<li class="fact">
+<h2>Gross value added per capita as a share of the EU15 average</h2>
+<p class="stat">Dublin 208.6%; Belfast 136.8%; Republic 128.0%; Northern Ireland 75.0%; border 60.5%</p>
+<p class="meta">2014 &middot; Irish and Northern Ireland sub-regions</p>
+<p class="note">Shows how much of the island&#39;s output is concentrated in Dublin and Belfast.</p>
+<p class="source">Source: <a href="https://sinnfein.ie/wp-content/uploads/2025/04/Economic_Benefits_of_a_United_Ireland3.pdf" rel="noopener">Economic Benefits of a United Ireland</a>, p. 12. <span class="tag">Advocacy source</span> Underlying data: Sinn Féin, citing CSO and ONS.</p>
+<p class="caveat"><strong>Note:</strong> Advocacy source. The sub-regions are not directly comparable units, and 2014 is the latest year shown.</p>
+</li>
+<li class="fact">
+<h2>Border region productivity relative to averages</h2>
+<p class="stat">54% of the island average; 61% of the EU15 average</p>
+<p class="meta">recent &middot; Irish border region</p>
+<p class="note">The southern border counties are among the weakest performers in the Republic.</p>
+<p class="source">Source: <a href="https://sinnfein.ie/wp-content/uploads/2025/04/Economic_Benefits_of_a_United_Ireland3.pdf" rel="noopener">Economic Benefits of a United Ireland</a>, p. 11. <span class="tag">Advocacy source</span> Underlying data: Sinn Féin, citing NERI.</p>
+<p class="caveat"><strong>Note:</strong> Advocacy source. The border region is defined differently on each side of the border.</p>
+</li>
+<li class="fact">
+<h2>Household disposable income gap with Northern Ireland, by Irish region</h2>
+<p class="stat">Eastern and Midland 24.1%, Southern 15.8%, Northern and Western 6.9%</p>
+<p class="meta">2018 &middot; Irish NUTS2 regions vs Northern Ireland</p>
+<p class="note">The border and western region is much closer to Northern Ireland&#39;s income level than Dublin is.</p>
+<p class="source">Source: <a href="https://www.esri.ie/system/files/publications/RS203.pdf" rel="noopener">Economic Overview of Ireland and Northern Ireland</a>, p. 33, Table 4.2. Underlying data: OECD regional economy database.</p>
+<p class="caveat"><strong>Note:</strong> Regional figures are gross of some tax and welfare effects and are three NUTS2 blocks, not counties.</p>
+</li>
+<li class="fact">
+<h2>Output per capita, 2018</h2>
+<p class="stat">England £32,857; Scotland £29,660; Wales £23,866; Northern Ireland £25,981; Republic GNI* €40,637</p>
+<p class="meta">2018 &middot; UK nations and Republic of Ireland</p>
+<p class="note">Puts Northern Ireland&#39;s output in the context of the other UK nations.</p>
+<p class="source">Source: <a href="https://sinnfein.ie/wp-content/uploads/2025/04/Economic_Benefits_of_a_United_Ireland3.pdf" rel="noopener">Economic Benefits of a United Ireland</a>, p. 9. <span class="tag">Advocacy source</span> Underlying data: Sinn Féin, citing ONS and CSO.</p>
+<p class="caveat"><strong>Note:</strong> Advocacy source. Mixing sterling and euro without a stated exchange rate makes the ranking indicative only.</p>
+</li>
+<li class="fact">
+<h2>Output per person: Irish GNI* vs Northern Ireland GDP</h2>
+<p class="stat">€53,400 vs €34,100 (56.5% gap)</p>
+<p class="meta">2022 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">GNI* strips out some multinational accounting effects that inflate Irish GDP.</p>
+<p class="source">Source: <a href="https://www.esri.ie/system/files/publications/RS203.pdf" rel="noopener">Economic Overview of Ireland and Northern Ireland</a>, p. 32, Table 4.1. Underlying data: OECD / CSO.</p>
+<p class="caveat"><strong>Note:</strong> Comparing a national measure (GNI*) with a regional one (GDP) is not like-for-like. Irish GDP per capita was €104,200 on the same table, but the ESRI treats that figure as distorted.</p>
+</li>
+<li class="fact">
+<h2>Tourism gross value added</h2>
+<p class="stat">€13.8 billion vs €2.9 billion</p>
+<p class="meta">2019 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">The all-island tourism industry is almost five times larger in the Republic.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 28. Underlying data: CSO / NISRA tourism satellite accounts.</p>
+
+</li>
+<li class="fact">
+<h2>International visitor spending</h2>
+<p class="stat">€4,874m vs €672m; 4.3 times as many trips</p>
+<p class="meta">2019 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">Spending per trip is also much higher in the Republic, not just trip numbers.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 28. Underlying data: Fáilte Ireland / Tourism NI.</p>
+
+</li>
+<li class="fact">
+<h2>Total cross-border goods and services trade</h2>
+<p class="stat">€7.384 billion: €4.725 billion north to south, €2.659 billion south to north</p>
+<p class="meta">2018 &middot; Ireland, north and south</p>
+<p class="note">Two different statistical systems, combined by the document.</p>
+<p class="source">Source: <a href="https://sinnfein.ie/wp-content/uploads/2025/04/Economic_Benefits_of_a_United_Ireland3.pdf" rel="noopener">Economic Benefits of a United Ireland</a>, p. 15. <span class="tag">Advocacy source</span> Underlying data: Sinn Féin, citing CSO and NISRA.</p>
+
+</li>
+<li class="fact">
+<h2>Cross-border trade by small and medium enterprises</h2>
+<p class="stat">£6.5 billion</p>
+<p class="meta">2018 &middot; Ireland, north and south</p>
+<p class="note">Presented as an all-time high, but the measure is not defined in the document.</p>
+<p class="source">Source: <a href="https://sinnfein.ie/wp-content/uploads/2025/04/Economic_Benefits_of_a_United_Ireland3.pdf" rel="noopener">Economic Benefits of a United Ireland</a>, p. 16. <span class="tag">Advocacy source</span> Underlying data: Sinn Féin, no primary source given.</p>
+<p class="caveat"><strong>Note:</strong> Advocacy source. The definition of SME and the data source are not given.</p>
+</li>
+<li class="fact">
+<h2>People crossing the border for work</h2>
+<p class="stat">between 23,000 and 30,000</p>
+<p class="meta">recent &middot; Ireland, north and south</p>
+<p class="note">A wide range, which the document does not reconcile.</p>
+<p class="source">Source: <a href="https://sinnfein.ie/wp-content/uploads/2025/04/Economic_Benefits_of_a_United_Ireland3.pdf" rel="noopener">Economic Benefits of a United Ireland</a>, p. 13. <span class="tag">Advocacy source</span> Underlying data: Sinn Féin, no primary source given.</p>
+<p class="caveat"><strong>Note:</strong> Advocacy source with no cited primary study for the range.</p>
+</li>
+    </ol>
+    <section class="block" aria-labelledby="points-to">
+      <h2 id="points-to">What this points to</h2>
+      <p>Both jurisdictions are internally unequal, and the border region underperforms on both sides. That is a problem of concentrated growth in two cities, and it exists inside the Republic as well as across the border. A united Ireland would have one regional policy, one set of fiscal transfers and one development brief for the whole island, which is more than either jurisdiction has now.</p>
+    </section>
+    <p class="outro">Regional inequality is a problem of concentrated growth in two cities, and it exists on both sides. A united Ireland would inherit it, along with the fiscal transfers that currently hold the peripheral regions together. It would also inherit the power to run a single regional policy for the whole island, which is the lever neither jurisdiction has today.</p>
+    <nav class="related" aria-label="Related statistical pages">
+      <h2>Related</h2>
+      <ul>
+        <li><a href="../small-firms-border/">Small firms and the border: 10 facts</a></li>
+        <li><a href="../living-standards-united-ireland/">10 statistics on living standards in a united Ireland</a></li>
+        <li><a href="../cross-border-trade-statistics/">Cross-border trade: 10 statistics</a></li>
+      </ul>
+    </nav>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><a href="../methodology.html">How these figures were selected and sourced</a></p>
+    <p class="noprint">Corrections: <a href="mailto:info@fabricationbelfast.com">info@fabricationbelfast.com</a>. Page references point to the linked PDF.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,725 @@
+{
+  "site": {
+    "name": "Tá.ie",
+    "baseUrl": "https://xn--t-ufa.ie",
+    "section": "Statistics",
+    "correctionsEmail": "info@fabricationbelfast.com"
+  },
+  "topics": [
+    {
+      "slug": "living-standards-united-ireland",
+      "query": "living standards united Ireland statistics",
+      "title": "10 statistics on living standards in a united Ireland",
+      "description": "Household income, output per person and consumer spending north and south, with the source and page for every figure.",
+      "thesis": "The gap between the two economies is real, but its size depends almost entirely on which measure you use.",
+      "clusters": [
+        "macro",
+        "demography"
+      ],
+      "tags": [
+        "living-standards",
+        "income",
+        "output",
+        "population"
+      ],
+      "intro": "Arguments about living standards in a united Ireland usually compare two different things and call them the same. The figures below are the ones the ESRI uses for its own north-south comparison, alongside the population data needed to read them. Each figure gives the year, the geography and the page of the source.",
+      "outro": "Taken together, these figures describe two economies that have diverged over two decades, with the Republic pulling ahead on output and income. That divergence is the case for unity. It shows what a larger, faster-growing all-island economy has to offer the north, and it sets the benchmark against which a new state would be judged.",
+      "caveat": "The size of the gap is the measure of what is available to close. The Republic's output per head is 57 per cent higher on GDP and 18.3 per cent higher on household disposable income, and either figure sets the level that Northern Ireland can grow towards inside a larger economy. The Republic's multinational sector is a strength of the all-island economy: it is the tax base that funds public services and investment. The distance shown here is what a growth path is measured against.",
+      "factIds": [
+        "gni-per-capita-gap",
+        "gdp-per-capita-gap",
+        "disposable-income-gap",
+        "disposable-income-growth",
+        "gni-growth-gap",
+        "consumption-per-capita",
+        "hourly-earnings-gap",
+        "gini-gap",
+        "sf-output-table",
+        "disposable-income-regions"
+      ]
+    },
+    {
+      "slug": "productivity-gap-numbers",
+      "query": "north south productivity gap Ireland statistics",
+      "title": "The North-South productivity gap in 10 numbers",
+      "description": "Output per hour and the structure of the two economies, sector by sector, with page references to the ESRI comparison.",
+      "thesis": "Productivity is the underlying gap that drives almost every other economic difference on the island.",
+      "clusters": [
+        "macro",
+        "labour"
+      ],
+      "tags": [
+        "productivity",
+        "sectors",
+        "fdi",
+        "public-sector"
+      ],
+      "intro": "Productivity sounds abstract, but it is the number that decides what wages an economy can sustain. The ESRI measures it per hour worked, sector by sector, and its sector tables also show where each economy concentrates its output and jobs.",
+      "outro": "The pattern is consistent: Northern Ireland is close to the Republic in construction and agriculture and far behind in the sectors where the Republic hosts large foreign-owned firms. That is the shape of the opportunity. A united Ireland would put the north inside the same policy and market framework that produced those sectors, rather than outside it.",
+      "caveat": "The gap is concentrated in the sectors where the Republic hosts large foreign-owned firms, which is where the all-island economy has the most room to grow. Northern Ireland is already close to the Republic in construction and agriculture, so the difference is not the workforce but the industrial base. A united Ireland would give the north access to the enterprise, tax and market environment that built the Republic's high-value sectors. Productivity is the measure that shows where that opportunity lies.",
+      "factIds": [
+        "productivity-per-hour",
+        "manufacturing-productivity",
+        "ict-productivity",
+        "productivity-sectors-lagging",
+        "manufacturing-gva-share",
+        "ict-gva-share",
+        "public-admin-gva-share",
+        "real-estate-gva-share",
+        "public-sector-employment",
+        "high-wage-sector-jobs"
+      ]
+    },
+    {
+      "slug": "fdi-north-south",
+      "query": "foreign direct investment Northern Ireland Republic of Ireland statistics",
+      "title": "Foreign investment north and south: 10 statistics",
+      "description": "Employment, firm numbers and turnover in foreign-owned companies in the Republic and Northern Ireland, sourced to the ESRI and IDA data.",
+      "thesis": "Foreign-owned firms are the single largest structural difference between the two economies.",
+      "clusters": [
+        "macro"
+      ],
+      "tags": [
+        "fdi",
+        "jobs",
+        "productivity"
+      ],
+      "intro": "The Republic's economic model has been built around attracting foreign-owned firms since the 1960s. Northern Ireland has pursued the same strategy with much less scale. These figures show how large the resulting difference has become, in jobs, firms and output per worker.",
+      "outro": "The scale of the difference is the strongest argument that Northern Ireland's economy could change under different policy. The Republic's FDI base took decades, EU membership and deliberate industrial policy to build. A united Ireland would put the north inside that framework rather than outside it. The gap is large because the model works, and the model is what unity extends.",
+      "caveat": "The Republic's FDI performance is the clearest demonstration of what a small, open, English-speaking economy inside the EU can attract. Northern Ireland has pursued the same strategy at a much smaller scale, and the five-fold gap in turnover per worker shows how much is available. A united Ireland would extend the Republic's tax, market-access and reputation advantages to the north, giving it the same draw for foreign investment that transformed the south.",
+      "factIds": [
+        "fdi-employment-share",
+        "fdi-jobs-growth",
+        "fdi-turnover-per-worker",
+        "fdi-firm-count",
+        "fdi-services-jobs",
+        "fdi-per-capita-ratio",
+        "ida-jobs",
+        "invest-ni-jobs",
+        "fdi-performance-ratio",
+        "invest-ni-wage-quality"
+      ]
+    },
+    {
+      "slug": "growth-dividend-unity",
+      "query": "economic modelling Irish unity GDP gain",
+      "title": "What economic models say unity would add: 10 figures",
+      "description": "The main published estimates of the economic effect of Irish unity, with scenario assumptions and the caveats the authors themselves make.",
+      "thesis": "The models agree that unity would help Northern Ireland more than the Republic. They disagree by a factor of five on how much.",
+      "clusters": [
+        "macro",
+        "fiscal"
+      ],
+      "tags": [
+        "models",
+        "growth"
+      ],
+      "intro": "There are only a handful of published economic models of Irish unity, and they were built at different times on different assumptions. The figures below are their headline results, presented with the scenario each one describes rather than as a single forecast.",
+      "outro": "The range is the story. Every published model finds a dividend, and the most expansionary finds a permanent shift in Northern Ireland's growth path. The difference between them is the assumption about whether unification changes productivity, and that is precisely the lever a new state would control.",
+      "caveat": "Every figure here is a scenario relative to a no-unity baseline, and all of them point the same way: unity adds growth, and it adds more to the north than to the Republic. The models differ on the size of the dividend, not its direction. The most conservative KLC scenario produces a temporary boost; the most expansionary produces a permanent shift in Northern Ireland's growth path. That range is the space a unity settlement would work within.",
+      "factIds": [
+        "hubner-long-run",
+        "hubner-short-run",
+        "hubner-scenario-1",
+        "hubner-scenario-2",
+        "hubner-scenario-3",
+        "hubner-gdp-per-capita",
+        "klc-growth-estimate",
+        "sf-hubner-estimate",
+        "historic-growth",
+        "hubner-government-cut"
+      ]
+    },
+    {
+      "slug": "wages-across-border",
+      "query": "wages Northern Ireland versus Republic of Ireland",
+      "title": "Wages and take-home pay across the border: 10 facts",
+      "description": "Gross earnings, purchasing power and income tax compared north and south, including what changes when you look at take-home pay.",
+      "thesis": "Gross wages are about a third higher in the Republic. Take-home pay is a different and smaller gap.",
+      "clusters": [
+        "macro",
+        "labour",
+        "fiscal"
+      ],
+      "tags": [
+        "wages",
+        "income",
+        "tax",
+        "low-pay"
+      ],
+      "intro": "Wage comparisons are the most quoted and least comparable statistics in the unity debate. Gross hourly earnings, purchasing power and after-tax income give three different answers. These figures show all three, with the source for each.",
+      "outro": "The consistent finding is a substantial gross wage advantage in the Republic, partly offset by a higher cost of living and a more progressive tax system. For a worker on a low income, the net difference is smaller than the headline ratio suggests. That is the room a united Ireland would have to raise the floor as well as the average.",
+      "caveat": "The Republic's wage advantage is the benchmark a united Ireland would work from. Gross hourly earnings are about a third higher there, and the Republic's more progressive tax system narrows the take-home gap for lower earners. A united Ireland would design its own taxes, and these figures show the room a new state would have to raise pay and protect low-income households at the same time.",
+      "factIds": [
+        "hourly-earnings-gap",
+        "disposable-income-gap",
+        "disposable-income-growth",
+        "public-sector-pay-gap",
+        "wage-equalisation-cost",
+        "tomlinson-tax-effect",
+        "income-tax-per-capita",
+        "sf-low-pay",
+        "social-contributions-per-capita",
+        "invest-ni-wage-quality"
+      ]
+    },
+    {
+      "slug": "subvention-10-numbers",
+      "query": "Northern Ireland subvention explained numbers",
+      "title": "The subvention, in 10 numbers",
+      "description": "The published £14.2 billion figure, its components, and the adjustments that produce a much smaller inherited deficit.",
+      "thesis": "The £14 billion subvention is an accounting gap, not a bill that would arrive on day one of a united Ireland.",
+      "clusters": [
+        "fiscal"
+      ],
+      "tags": [
+        "subvention",
+        "debt",
+        "pensions",
+        "defence"
+      ],
+      "intro": "The subvention is the most contested number in the unity debate and the least well explained. It is the gap between taxes raised in Northern Ireland and public spending allocated to it, including a per-capita share of UK-wide costs. These figures break it down.",
+      "outro": "The published figure is real, but most of it is not a cost that a new Irish state would carry. Pensions, debt interest and defence account for the bulk of the difference. The remaining inherited deficit is small enough to be financed, which is why the argument has shifted from whether unity is affordable to what growth and policy would do afterwards.",
+      "caveat": "Every adjustment here is a political judgment about what the UK would continue to pay and what a united Ireland would accept, and the published figures show how much of the subvention is negotiable rather than fixed. Pensions, debt interest and defence make up the bulk of it. The £1.5 billion figure is a most-likely case, and the point of the breakdown is how small the inherited deficit becomes once those items are separated out.",
+      "factIds": [
+        "subvention-published-2023",
+        "subvention-components-2023",
+        "subvention-adjusted",
+        "subvention-adjustments-table",
+        "pension-cost-ni",
+        "debt-interest-allocation",
+        "defence-allocation",
+        "non-identified-expenditure",
+        "outside-uk-expenditure",
+        "max-inherited-deficit"
+      ]
+    },
+    {
+      "slug": "cost-of-unity-first-decade",
+      "query": "cost of united Ireland first ten years",
+      "title": "The first decade of a united Ireland: 10 fiscal projections",
+      "description": "Year-one costs, break-even years and the growth assumptions behind the main fiscal model of Irish unity.",
+      "thesis": "Under all three published growth paths, the inherited deficit closes within a decade.",
+      "clusters": [
+        "fiscal"
+      ],
+      "tags": [
+        "cost-of-unity",
+        "growth",
+        "models"
+      ],
+      "intro": "The fiscal case for unity does not rest on the subvention alone. It rests on what happens to tax revenue if Northern Ireland's economy grows faster inside a larger state. These figures set out the model, its assumptions and its results.",
+      "outro": "The model's central claim is that even the slowest growth path reaches break-even within nine years, and the fastest produces a surplus by year five. That is a strong result, and it rests on assumptions a united Ireland would control: €1 billion a year of extra investment, phased pay equalisation, and a growth boost drawn from Central European experience.",
+      "caveat": "The model assumes Northern Ireland matches the performance of Central European states after EU accession, and that is the point: those states changed their policy environment and their growth followed. The paper holds prices constant, excludes EU or US transition funding, and assumes the UK pays pensions pro rata, all of which are conservative choices. Under all three published growth paths the inherited deficit closes within a decade.",
+      "factIds": [
+        "year-one-cost-unity",
+        "year-one-burden",
+        "wage-equalisation-cost",
+        "pension-transfer-cost",
+        "path-a",
+        "path-b",
+        "path-c",
+        "worst-case-pensions",
+        "current-tax-take",
+        "debt-gni-effect"
+      ]
+    },
+    {
+      "slug": "tax-north-south",
+      "query": "tax comparison Northern Ireland Republic of Ireland",
+      "title": "Tax north and south: 10 statistics",
+      "description": "Income tax, corporation tax, VAT and social contributions per person in the two jurisdictions, with source pages.",
+      "thesis": "The Republic raises far more tax per person, and the difference is concentrated in two taxes.",
+      "clusters": [
+        "fiscal"
+      ],
+      "tags": [
+        "tax"
+      ],
+      "intro": "A state's tax base determines what it can afford. These figures compare the two jurisdictions per head, which removes the effect of population size and shows where the revenue actually comes from.",
+      "outro": "The Republic collects nearly €7,000 more per person, mostly through income tax and corporation tax. VAT is actually a larger share of the Northern Ireland tax base. A united Ireland would decide which of those differences to keep, and the Republic's revenue base gives it more room than the north has now.",
+      "caveat": "The Republic raises nearly €7,000 more per person, mostly through income tax and corporation tax, and that is the fiscal capacity a united Ireland would inherit. The Republic's corporation tax base is concentrated and volatile, which is a reason to manage it carefully, not a reason the gap is illusory. Per-capita figures show the scale of the revenue base a new state would have across the whole island.",
+      "factIds": [
+        "tax-per-capita",
+        "income-tax-per-capita",
+        "corporation-tax-per-capita",
+        "vat-per-capita",
+        "social-contributions-per-capita",
+        "tax-underestimate-hq",
+        "central-services-tax",
+        "tomlinson-tax-effect",
+        "current-tax-take",
+        "sf-gos-share"
+      ]
+    },
+    {
+      "slug": "public-spending-priorities",
+      "query": "public spending Northern Ireland versus Ireland comparison",
+      "title": "What the two governments spend money on: 10 comparisons",
+      "description": "Health, education, social protection, defence and capital spending per person in Northern Ireland and the Republic.",
+      "thesis": "Northern Ireland spends more per person overall but less on health and capital investment.",
+      "clusters": [
+        "fiscal",
+        "health",
+        "education"
+      ],
+      "tags": [
+        "spending",
+        "health",
+        "education"
+      ],
+      "intro": "Total public spending is higher per person in Northern Ireland, which is often taken as proof that it is better funded. The composition tells a different story. These figures compare what the money is actually spent on.",
+      "outro": "Northern Ireland spends more on social protection and defence and less on health, housing, transport and capital projects. Those are choices made within a UK framework, not permanent features of the region. They are also the areas where a united Ireland would have both the reason and the revenue to spend more.",
+      "caveat": "Northern Ireland's higher total includes an allocated share of UK defence and debt interest that never reaches Northern Ireland. The Republic's health share is higher partly because its system is funded through taxation, and that is the model a united Ireland would bring to the north. Gross expenditure comparisons are a guide to the choices available, and the composition shows where a new state could redirect money towards health and capital investment.",
+      "factIds": [
+        "total-expenditure-per-capita",
+        "government-expenditure-per-capita",
+        "capital-share-expenditure",
+        "social-protection-per-capita",
+        "defence-per-capita",
+        "health-per-capita",
+        "health-share-expenditure",
+        "education-share-expenditure",
+        "debt-interest-per-capita",
+        "benefit-reliance"
+      ]
+    },
+    {
+      "slug": "pensions-debt-unity",
+      "query": "pensions national debt united Ireland",
+      "title": "Pensions and national debt in a united Ireland: 10 facts",
+      "description": "The pension bill, UK debt interest, and the legal and political arguments about what a united Ireland would inherit.",
+      "thesis": "Pensions and debt are the two largest items in the subvention, and the two most likely to be negotiated rather than inherited.",
+      "clusters": [
+        "fiscal"
+      ],
+      "tags": [
+        "pensions",
+        "debt"
+      ],
+      "intro": "Pensions and national debt together account for well over half of the published subvention. Both are legal and political questions before they are fiscal ones. These figures set out the amounts and the arguments on each side.",
+      "outro": "The UK has a strong record of paying pensions to people who contributed to its system and then moved abroad, and the 2020 bilateral convention with Ireland follows that logic. Debt is legally owed by the UK Treasury. A united Ireland would have a strong negotiating position on both, and an ageing population is a reason to start the transition sooner rather than later.",
+      "caveat": "Pension entitlements are a matter of practice and political choice, and the UK has a strong record of paying pensions to people who contributed to its system and then moved abroad. The 2020 bilateral convention with Ireland follows that logic, and the paper's argument that the UK would pay rests on precedent and self-interest. Debt is legally owed by the UK Treasury, so a united Ireland would enter the negotiation with a strong position on both.",
+      "factIds": [
+        "pension-cost-ni",
+        "pension-transfer-cost",
+        "debt-interest-2019",
+        "debt-interest-per-capita",
+        "debt-gni-effect",
+        "max-inherited-deficit",
+        "worst-case-pensions",
+        "subvention-adjusted",
+        "year-one-cost-unity",
+        "subvention-adjustments-table"
+      ]
+    },
+    {
+      "slug": "defence-diplomacy-subvention",
+      "query": "defence spending subvention Northern Ireland",
+      "title": "Defence, diplomacy and the subvention: 10 numbers",
+      "description": "How much of Northern Ireland's fiscal allocation goes to UK defence, embassies and overseas spending, and what would replace it.",
+      "thesis": "A large slice of the subvention pays for things that are not in Northern Ireland at all.",
+      "clusters": [
+        "fiscal",
+        "eu"
+      ],
+      "tags": [
+        "defence",
+        "eu"
+      ],
+      "intro": "Northern Ireland is allocated a per-capita share of UK-wide defence, diplomacy and overseas aid. Almost none of that money is spent in Northern Ireland. These figures show how much is involved and what an Irish alternative would cost.",
+      "outro": "Defence and overseas spending are the clearest examples of subvention money that would not follow unity. Replacing them with Irish-level spending would save over £1 billion a year even after a significant increase in the Irish defence budget. A united Ireland would make its own choices about defence, diplomacy and its EU contribution, and it would make them with the savings in hand.",
+      "caveat": "Replacing UK-wide defence and overseas spending with Irish-level spending would save over £1 billion a year, even after a significant increase in the Irish defence budget. A united Ireland would join the EU and pay a contribution on a much larger population and economy, and it would run its own diplomatic service. Those are costs a new state would choose and control, against an allocation that currently never reaches Northern Ireland.",
+      "factIds": [
+        "defence-allocation",
+        "defence-allocation-2019",
+        "defence-per-capita",
+        "defence-adjustment",
+        "defence-saving-2021",
+        "irish-defence-budget",
+        "outside-uk-expenditure",
+        "subvention-published-2023",
+        "sf-non-identifiable",
+        "non-identified-expenditure"
+      ]
+    },
+    {
+      "slug": "subvention-history",
+      "query": "history of Northern Ireland subvention",
+      "title": "A century of the subvention: 10 figures",
+      "description": "Northern Ireland's fiscal balance from partition to the present, including the years it ran a surplus.",
+      "thesis": "The subvention is not a permanent fact of Northern Ireland's economy. It is a product of a century of divergence.",
+      "clusters": [
+        "fiscal",
+        "labour"
+      ],
+      "tags": [
+        "subvention",
+        "history"
+      ],
+      "intro": "Northern Ireland paid an imperial contribution to London at partition and ran a government surplus. The deficit appeared later, grew during the Troubles, peaked after the financial crisis and has moved with UK fiscal policy ever since. These figures trace that history.",
+      "outro": "The historical record undermines the claim that Northern Ireland is inherently unviable. The region's fiscal position has moved with industrial decline, conflict, austerity and inflation, which makes it a policy outcome rather than a permanent condition. A united Ireland would be the next policy change in that history, and the record shows the position can move.",
+      "caveat": "The historical figures use different definitions, price bases and accounting conventions, and the early estimates are approximations. That is what a century of divergence looks like in the data. The 1960s and 1970s numbers come from academic work on regional public finance rather than current ONS methodology, but they show the direction and scale of the change: Northern Ireland ran a surplus at partition, and the deficit appeared later, grew during the Troubles and peaked after the financial crisis.",
+      "factIds": [
+        "subvention-history",
+        "deficit-history-2021",
+        "subvention-2019",
+        "subvention-adjusted-2021",
+        "subvention-table-2019",
+        "ni-1930s",
+        "sf-provisional-subvention",
+        "sf-subvention-estimate",
+        "agriculture-employment",
+        "subvention-components-2023"
+      ]
+    },
+    {
+      "slug": "deconstructing-14-billion",
+      "query": "why is Northern Ireland subvention 14 billion",
+      "title": "Deconstructing the £14 billion subvention: 10 figures",
+      "description": "Where the headline subvention figure comes from, what is inside it, and which parts are accounting rather than spending.",
+      "thesis": "The most quoted number in the unity debate is an accounting residual, and it is not designed to answer the question people use it for.",
+      "clusters": [
+        "fiscal"
+      ],
+      "tags": [
+        "subvention"
+      ],
+      "intro": "The £14 billion figure is published by the ONS, quoted by journalists and used on both sides of the argument. It is not an estimate of what unity would cost. These figures show exactly what it measures and what it leaves out.",
+      "outro": "The figure is best read as a measure of Northern Ireland's position inside the UK fiscal system, not as a price tag for leaving it. Its largest components are pensions, debt interest and defence, all of which would be negotiated. The rest is a tax base that understates Northern Ireland's contribution because of how UK companies book their taxes, and that is the base a united Ireland would broaden.",
+      "caveat": "The £14 billion figure is a legitimate measure of the regional fiscal balance, and it shows that Northern Ireland's public services are funded well above its local tax base. That is a real structural weakness inside the UK system, and it is also the measure of what a new state would replace. Its largest components are pensions, debt interest and defence, all of which would be negotiated, and the rest is a tax base that understates Northern Ireland's contribution because of how UK companies book their taxes.",
+      "factIds": [
+        "subvention-published-2023",
+        "subvention-components-2023",
+        "subvention-adjustments-table",
+        "accounting-adjustments",
+        "accounting-adjustments-2019",
+        "tax-underestimate-hq",
+        "central-services-tax",
+        "sf-provisional-subvention",
+        "sf-subvention-estimate",
+        "sf-non-identifiable"
+      ]
+    },
+    {
+      "slug": "cross-border-trade-statistics",
+      "query": "cross border trade Ireland statistics",
+      "title": "Cross-border trade: 10 statistics",
+      "description": "Goods and services flows between Northern Ireland and the Republic, by value, share and direction, with source pages.",
+      "thesis": "North-south trade has grown steadily, and it is still smaller than the trade each side does with Britain.",
+      "clusters": [
+        "trade"
+      ],
+      "tags": [
+        "trade",
+        "border"
+      ],
+      "intro": "Cross-border trade is often discussed as if it were the whole all-island economy. It is a significant and growing flow, but it remains smaller than either jurisdiction's trade with Great Britain. These figures give the actual values and shares.",
+      "outro": "The direction of travel is clear: the Republic's share of Northern Ireland's trade has risen while Britain's has fallen. Brexit accelerated a realignment that was already under way, and a united Ireland would complete it by removing the border from the all-island market altogether. The figures show that market matters more to Northern Ireland than it did a decade ago.",
+      "caveat": "The data measure flows, not the cost of crossing, and they come from two statistical systems with different definitions. The direction is what matters: the Republic's share of Northern Ireland's trade has risen while Britain's has fallen, and the all-island market now matters more to Northern Ireland than it did a decade ago. Services trade is the largest part of the all-island economy, and it is the part with the most room to grow once the border is gone.",
+      "factIds": [
+        "sf-cross-border-trade",
+        "ni-ireland-trade-values",
+        "ni-total-trade",
+        "ireland-share-ni-trade",
+        "ni-services-ireland",
+        "sf-ni-exports-south",
+        "uk-share-irish-exports",
+        "irish-total-exports",
+        "hubner-export-growth",
+        "hubner-import-growth"
+      ]
+    },
+    {
+      "slug": "ni-trade-realignment",
+      "query": "Northern Ireland trade with Great Britain decline",
+      "title": "How Northern Ireland's trade has shifted: 10 numbers",
+      "description": "The fall in Great Britain's share of Northern Ireland trade and the rise of north-south flows since 2015.",
+      "thesis": "Northern Ireland's trade has turned south and away from Britain, and the change is largest in services.",
+      "clusters": [
+        "trade",
+        "macro"
+      ],
+      "tags": [
+        "trade",
+        "brexit"
+      ],
+      "intro": "Brexit changed the legal and practical terms on which Northern Ireland trades. The statistics show a realignment that predates the protocol in some respects and accelerated after it. These figures track the shift from 2015 to 2022.",
+      "outro": "The shift is large enough to be structural: Britain's share of Northern Ireland exports fell by ten points, and the Republic's share rose by seven and a half. Services are the most dramatic case, with Britain's share of Northern Ireland services imports falling from 80 to 65 per cent. That is the clearest evidence that the all-island economy is becoming more integrated, and unity would finish the job.",
+      "caveat": "Brexit is likely an important driver, and the Republic's faster growth and its multinational services firms are part of the story too. Both point the same way: Northern Ireland's trade is turning south. The data stop in 2022, and the shift has continued as the Windsor Framework has been implemented, which is why the realignment looks structural rather than temporary.",
+      "factIds": [
+        "ni-gb-import-share",
+        "ni-gb-services-share",
+        "ireland-share-ni-trade",
+        "sf-gb-sales-decline",
+        "uk-share-irish-exports",
+        "sf-brexit-trade",
+        "hubner-export-growth",
+        "hubner-import-growth",
+        "hubner-trade-creation",
+        "hubner-accumulated-trade"
+      ]
+    },
+    {
+      "slug": "small-firms-border",
+      "query": "small business cross border trade Ireland",
+      "title": "Small firms and the border: 10 facts",
+      "description": "Business counts, SME trade values and intermediate goods in cross-border commerce.",
+      "thesis": "More Northern Ireland firms trade south than trade to Britain, but the average southward trade is much smaller.",
+      "clusters": [
+        "trade",
+        "regional"
+      ],
+      "tags": [
+        "sme",
+        "trade",
+        "border",
+        "supply-chains"
+      ],
+      "intro": "Large firms dominate trade values, but small firms dominate the number of businesses that actually cross the border. These figures look at the firm-level picture, including the share of cross-border trade that is intermediate goods moving through supply chains.",
+      "outro": "The border is a bigger issue for small firms than the aggregate trade figures suggest. More firms trade south than east, even though eastward trade is worth far more per firm. That makes administrative costs, customs and regulatory differences disproportionately important to the businesses least able to absorb them, and it is those costs that a united Ireland would remove.",
+      "caveat": "The figures on SME trade and intermediate goods come from an advocacy document, and the claim that more firms trade south than east comes from NISRA. Both describe the same reality: the border is a bigger issue for small firms than the aggregate trade figures suggest. More firms trade south than east, even though eastward trade is worth far more per firm, which is why removing administrative costs and customs differences would matter most to the businesses least able to absorb them.",
+      "factIds": [
+        "sf-sme-trade",
+        "sf-business-count",
+        "sf-intermediate-goods",
+        "sf-cross-border-trade",
+        "sf-border-gva",
+        "sf-cross-border-workers",
+        "hubner-trade-cost",
+        "sf-ni-exports-south",
+        "ni-services-ireland",
+        "ni-ireland-trade-values"
+      ]
+    },
+    {
+      "slug": "jobs-united-ireland",
+      "query": "united Ireland jobs employment statistics",
+      "title": "Work and joblessness in Northern Ireland: 10 statistics",
+      "description": "Employment, participation, economic inactivity and the reasons people give for being outside the labour market.",
+      "thesis": "Northern Ireland's problem is not unemployment. It is inactivity and the quality of the jobs it has.",
+      "clusters": [
+        "labour",
+        "macro"
+      ],
+      "tags": [
+        "jobs",
+        "inactivity",
+        "fdi",
+        "public-sector",
+        "welfare"
+      ],
+      "intro": "Unemployment in Northern Ireland is low by historical standards, which makes it a weak guide to the state of the labour market. The more revealing numbers are participation, inactivity and the kind of jobs the economy creates. These are the figures that matter for any claim about employment after unity.",
+      "outro": "The labour market that a united Ireland would inherit has high inactivity, a large public sector, low pay in a significant share of jobs, and a small foreign-owned sector. Those are the conditions any jobs dividend would have to change. The Republic's labour market is the nearest example of what a different policy environment can produce, and unity would apply it to the north.",
+      "caveat": "The labour market figures describe the starting point, and the starting point is an economy with high inactivity, a large public sector, low pay in a significant share of jobs and a small foreign-owned sector. Those are the conditions a jobs dividend would change, and they are conditions of the UK model in the north rather than fixed features of the workforce. The Republic's labour market shows what a different policy environment can produce.",
+      "factIds": [
+        "employment-rate",
+        "participation-rate",
+        "unemployment-2023",
+        "inactivity-rate",
+        "inactivity-reasons",
+        "benefit-reliance",
+        "universal-credit-work",
+        "public-sector-employment",
+        "fdi-employment-share",
+        "fdi-jobs-growth"
+      ]
+    },
+    {
+      "slug": "low-pay-wage-gaps",
+      "query": "low pay Northern Ireland statistics",
+      "title": "Low pay and job quality in Northern Ireland: 10 numbers",
+      "description": "Earnings gaps, low-pay shares and the wage premium in foreign-owned firms.",
+      "thesis": "Northern Ireland has more low-paid jobs than the Republic, and the difference is structural rather than seasonal.",
+      "clusters": [
+        "labour",
+        "macro"
+      ],
+      "tags": [
+        "wages",
+        "low-pay",
+        "welfare"
+      ],
+      "intro": "Average wages hide as much as they reveal. These figures look at the bottom of the distribution as well as the average, and at the sectors and firm types where the gap between the two jurisdictions is widest.",
+      "outro": "The wage gap is not evenly spread. It is widest in the sectors where the Republic hosts foreign-owned firms and narrowest in construction and agriculture. That pattern shows the gap is about the kind of firms an economy has, not about the productivity of an individual worker. A united Ireland would change the firm mix, and that is how a rising tide would reach the lowest-paid jobs.",
+      "caveat": "The most quoted Northern Ireland figure, that about 20 per cent of workers earn below a living wage, comes from a party document that cites NERI research; the living wage is a voluntary benchmark rather than a legal minimum. The pattern is what matters: the gap is widest in the sectors where the Republic hosts foreign-owned firms and narrowest in construction and agriculture. That is a difference in the kind of firms an economy has, and it is the difference a united Ireland would change.",
+      "factIds": [
+        "sf-low-pay",
+        "hourly-earnings-gap",
+        "invest-ni-wage-quality",
+        "high-wage-sector-jobs",
+        "sf-workless-households",
+        "universal-credit-work",
+        "benefit-reliance",
+        "employment-rate",
+        "inactivity-rate",
+        "sf-covid-hit"
+      ]
+    },
+    {
+      "slug": "population-migration-statistics",
+      "query": "population migration Ireland north south statistics",
+      "title": "Population, migration and ageing: the statistics",
+      "description": "Population size, growth, age structure and migration in the Republic and Northern Ireland, with source pages.",
+      "thesis": "The Republic's population is growing faster and is younger, and migration is the main reason.",
+      "clusters": [
+        "demography",
+        "labour"
+      ],
+      "tags": [
+        "population",
+        "migration",
+        "ageing"
+      ],
+      "intro": "Population is the denominator in almost every economic comparison. The Republic has more than two and a half times Northern Ireland's population, a younger age structure and faster growth driven largely by migration. These figures establish the baseline.",
+      "outro": "The demographic difference is an advantage for the all-island economy. A younger, faster-growing population supports a larger tax base and more workers per pensioner, and Northern Ireland's older population is a fiscal cost that a larger state is better placed to carry. A united Ireland would pool both, which is how the Republic's demographic strength reaches the north.",
+      "caveat": "The figures are historical estimates, and projections depend on migration assumptions that have been wrong before. What they show is a Republic with more than two and a half times Northern Ireland's population, a younger age structure and faster growth driven largely by migration. That is a larger tax base and more workers per pensioner, and it is the demographic position a united Ireland would build on.",
+      "factIds": [
+        "population-2022",
+        "population-growth",
+        "population-growth-recent",
+        "working-age-projections",
+        "brain-drain",
+        "age-65-share",
+        "age-working-share",
+        "age-under-15-share",
+        "old-age-dependency",
+        "total-dependency-ratio"
+      ]
+    },
+    {
+      "slug": "health-spending-facts",
+      "query": "health spending Northern Ireland Ireland comparison",
+      "title": "Health spending north and south: 10 facts",
+      "description": "Health budgets, bed capacity, waiting lists and life expectancy in the two jurisdictions.",
+      "thesis": "The Republic spends more on health per person, and the north has far longer waits.",
+      "clusters": [
+        "health",
+        "fiscal"
+      ],
+      "tags": [
+        "spending",
+        "waiting-lists",
+        "capacity",
+        "mortality",
+        "life-expectancy"
+      ],
+      "intro": "Health is the largest devolved budget in Northern Ireland and one of the largest in the Republic. The two systems were built on different principles, and the outcome data have diverged sharply in recent years. These figures compare spending, capacity and results.",
+      "outro": "The Republic spends about a quarter more per person on health and has much shorter long waits. Northern Ireland still has more hospital beds per person and a similar infant mortality rate to the UK average. The picture is of two systems under different pressures, and the Republic's spending and waits show what a united Ireland could bring to the north.",
+      "caveat": "The Republic spends about a quarter more per person on health and has much shorter long waits. Northern Ireland still has more hospital beds per person, and that capacity is an asset a united Ireland would keep. The two systems were built on different principles, and the figures show what the Republic's tax-funded model delivers in spending and waiting times.",
+      "factIds": [
+        "health-share-expenditure",
+        "health-per-capita",
+        "waiting-18-months",
+        "waiting-total",
+        "hospital-beds",
+        "infant-mortality",
+        "life-expectancy",
+        "life-expectancy-gender-gap",
+        "total-expenditure-per-capita",
+        "government-expenditure-per-capita"
+      ]
+    },
+    {
+      "slug": "education-outcomes",
+      "query": "education outcomes Northern Ireland Ireland comparison",
+      "title": "Education outcomes north and south: 10 statistics",
+      "description": "Enrolment, early school leaving, qualifications and NEET rates in the Republic and Northern Ireland.",
+      "thesis": "Northern Ireland's education system produces fewer qualifications at every stage after the early years.",
+      "clusters": [
+        "education",
+        "labour",
+        "demography"
+      ],
+      "tags": [
+        "enrolment",
+        "qualifications",
+        "school",
+        "neet"
+      ],
+      "intro": "Education is the policy area where the north-south gap is largest and least disputed. Enrolment falls away earlier in Northern Ireland, early school leaving is higher, and fewer young adults hold post-secondary qualifications. These figures document the pattern.",
+      "outro": "The gap is not about the quality of individual schools. It is about retention: Northern Ireland keeps fewer young people in education after 16 and sends fewer into further education. Academic selection and the structure of post-primary schooling are the most cited explanations, and they are policy choices that a united Ireland would have the scope to change.",
+      "caveat": "The Republic's higher enrolment partly reflects different course structures and a larger further education sector. Northern Ireland's university sector is smaller, which pushes students abroad rather than out of education. The pattern is what matters: Northern Ireland keeps fewer young people in education after 16 and sends fewer into further education, and that is a policy choice a united Ireland would change.",
+      "factIds": [
+        "early-years-enrolment",
+        "enrolment-15-19",
+        "enrolment-20-29",
+        "early-school-leaving",
+        "neet-rate",
+        "low-qualifications",
+        "post-secondary-qualifications",
+        "grammar-school-share",
+        "education-share-expenditure",
+        "brain-drain"
+      ]
+    },
+    {
+      "slug": "regional-inequality-island",
+      "query": "regional inequality Ireland north south",
+      "title": "Regional inequality and the border economy: 10 numbers",
+      "description": "How output and income are distributed between Dublin, Belfast and the border region, in both jurisdictions.",
+      "thesis": "The island has two successful capitals and a large periphery, in both jurisdictions.",
+      "clusters": [
+        "regional",
+        "macro",
+        "fiscal",
+        "trade"
+      ],
+      "tags": [
+        "regional",
+        "border",
+        "living-standards",
+        "output",
+        "sme"
+      ],
+      "intro": "The unity debate often compares two national averages. The regional data show a more complicated picture: both jurisdictions are internally unequal, and the border region underperforms on both sides. These figures set out the pattern.",
+      "outro": "Regional inequality is a problem of concentrated growth in two cities, and it exists on both sides. A united Ireland would inherit it, along with the fiscal transfers that currently hold the peripheral regions together. It would also inherit the power to run a single regional policy for the whole island, which is the lever neither jurisdiction has today.",
+      "caveat": "Both jurisdictions are internally unequal, and the border region underperforms on both sides. That is a problem of concentrated growth in two cities, and it exists inside the Republic as well as across the border. A united Ireland would have one regional policy, one set of fiscal transfers and one development brief for the whole island, which is more than either jurisdiction has now.",
+      "factIds": [
+        "sf-regional-gva",
+        "sf-border-gva",
+        "disposable-income-regions",
+        "sf-output-table",
+        "gni-per-capita-gap",
+        "tourism-gva",
+        "tourism-spend",
+        "sf-cross-border-trade",
+        "sf-sme-trade",
+        "sf-cross-border-workers"
+      ]
+    },
+    {
+      "slug": "united-ireland-eu-figures",
+      "query": "united Ireland EU membership statistics",
+      "title": "A united Ireland in the EU: the figures",
+      "description": "EU funding, trade exposure and the German precedent for a region rejoining a larger market.",
+      "thesis": "The EU is the strongest structural argument for unity, and the hardest part to cost.",
+      "clusters": [
+        "eu",
+        "trade",
+        "fiscal"
+      ],
+      "tags": [
+        "eu",
+        "brexit",
+        "germany",
+        "eu-access"
+      ],
+      "intro": "Northern Ireland left the EU with the rest of the UK. The Republic remained. Under the Good Friday Agreement and the EU's own position, a united Ireland would rejoin the union as part of an existing member state rather than as a new applicant. These figures set out what that would mean in practice.",
+      "outro": "EU membership would give Northern Ireland access to the single market for services, which it lost with Brexit, and would remove the regulatory border between the two parts of the island. It would also give a united Ireland a voice in the EU's decisions and a seat at the table where the rules affecting the island are made. The German precedent shows the scale of the opportunity.",
+      "caveat": "East Germany's experience shows the scale of what EU membership can mobilise for a region that has fallen behind: it received very large transfers for decades as it was rebuilt and modernised. The EU has no equivalent fund for Irish unity, and the German precedent is cited in an advocacy paper. What is certain is that a united Ireland would rejoin the union as part of an existing member state, with access to the single market for services and no regulatory border between the two parts of the island.",
+      "factIds": [
+        "sf-german-precedent",
+        "eu-funding-ni",
+        "sf-brexit-trade",
+        "outside-uk-expenditure",
+        "irish-total-exports",
+        "uk-share-irish-exports",
+        "ni-gb-import-share",
+        "hubner-roi-cost",
+        "sf-ni-exports-south",
+        "ni-gb-services-share"
+      ]
+    }
+  ]
+}

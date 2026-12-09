@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The first decade of a united Ireland: 10 fiscal projections | Tá.ie</title>
+<meta name="description" content="Year-one costs, break-even years and the growth assumptions behind the main fiscal model of Irish unity.">
+<link rel="canonical" href="https://xn--t-ufa.ie/statistics/cost-of-unity-first-decade/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The first decade of a united Ireland: 10 fiscal projections">
+<meta property="og:description" content="Year-one costs, break-even years and the growth assumptions behind the main fiscal model of Irish unity.">
+<meta property="og:url" content="https://xn--t-ufa.ie/statistics/cost-of-unity-first-decade/">
+<style>
+  :root {
+    --ink: #2d2a24;
+    --muted: #5c5546;
+    --faint: #6f6757;
+    --paper: #f7f4ee;
+    --card: #fffdf7;
+    --line: #e5decf;
+    --green: #174a2e;
+    --green-dark: #123c25;
+    --wash: #ece5d6;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  a { color: var(--green); }
+  a:focus-visible, summary:focus-visible {
+    outline: 2px solid #9ab894;
+    outline-offset: 2px;
+  }
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--green);
+    color: #fff;
+    padding: 10px 16px;
+    z-index: 10;
+  }
+  .skip:focus { left: 12px; top: 12px; }
+  header.site {
+    border-bottom: 1px solid var(--line);
+    background: #fbf8f1;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  header.site .wrap {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 18px;
+    padding-bottom: 14px;
+  }
+  .brand {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 0.3px;
+    color: var(--green);
+  }
+  .brand a { text-decoration: none; color: inherit; }
+  .section-name {
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  main { padding: 34px 0 10px; }
+  .crumbs {
+    margin: 0 0 18px;
+    font-size: 13px;
+    color: var(--faint);
+  }
+  .crumbs a { text-decoration: none; border-bottom: 1px solid #c9d8c1; }
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 5vw, 40px);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    color: var(--green);
+  }
+  .standfirst {
+    margin: 0 0 22px;
+    font-size: 20px;
+    line-height: 1.45;
+    color: #4a453a;
+  }
+  .intro { margin: 0 0 30px; }
+  .facts {
+    list-style: none;
+    counter-reset: fact;
+    margin: 0;
+    padding: 0;
+  }
+  .fact {
+    counter-increment: fact;
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px 22px 18px 66px;
+    margin: 0 0 16px;
+  }
+  .fact::before {
+    content: counter(fact, decimal-leading-zero);
+    position: absolute;
+    left: 20px;
+    top: 22px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #6f8f68;
+    font-variant-numeric: tabular-nums;
+  }
+  .fact h2 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    line-height: 1.35;
+  }
+  .fact .stat {
+    margin: 0 0 6px;
+    font-size: 25px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .fact .meta {
+    margin: 0 0 10px;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    color: var(--faint);
+  }
+  .fact .note { margin: 0 0 10px; }
+  .fact .source {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .fact .caveat {
+    margin: 10px 0 0;
+    padding: 10px 12px;
+    background: #fbf6ea;
+    border-left: 3px solid #d8c79a;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #5c5443;
+  }
+  .tag {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: #f0e6cf;
+    color: #7a5d18;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: 1px;
+  }
+  .block {
+    margin: 34px 0 0;
+    padding: 24px 26px;
+    background: #f1efe6;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+  }
+  .block h2 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .block p { margin: 0; }
+  .outro { margin: 26px 0 0; }
+  .related {
+    margin: 40px 0 0;
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+  }
+  .related h2 {
+    margin: 0 0 12px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .related ul { margin: 0; padding: 0; list-style: none; }
+  .related li { margin: 0 0 9px; }
+  .related a { text-decoration: none; border-bottom: 1px solid #c9d8c1; }
+  footer.site {
+    margin-top: 46px;
+    border-top: 1px solid var(--line);
+    padding: 22px 0 40px;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  footer.site p { margin: 0 0 8px; }
+  .hub-group { margin: 0 0 30px; }
+  .hub-group h2 {
+    margin: 0 0 10px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 7px;
+  }
+  .hub-group ul { margin: 0; padding: 0; list-style: none; }
+  .hub-group li { margin: 0 0 12px; }
+  .hub-group a { font-weight: 600; text-decoration: none; }
+  .hub-group a:hover { text-decoration: underline; }
+  .hub-group .hub-desc { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
+  .method h2 { margin: 30px 0 8px; font-size: 21px; color: var(--green); }
+  .method h3 { margin: 22px 0 6px; font-size: 17px; }
+  .method ul { padding-left: 22px; }
+  .method li { margin: 0 0 6px; }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .fact { padding: 20px 18px 16px 18px; }
+    .fact::before { position: static; display: block; margin-bottom: 6px; }
+    .fact .stat { font-size: 22px; }
+    .block { padding: 20px; }
+  }
+  @media print {
+    body { background: #fff; }
+    .fact, .block { break-inside: avoid; }
+    .related, footer.site .noprint { display: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <p class="brand"><a href="/">Tá.ie</a></p>
+    <p class="section-name">Statistics</p>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <p class="crumbs"><a href="../">Statistics</a></p>
+    <h1>The first decade of a united Ireland: 10 fiscal projections</h1>
+    <p class="standfirst">Under all three published growth paths, the inherited deficit closes within a decade.</p>
+    <p class="intro">The fiscal case for unity does not rest on the subvention alone. It rests on what happens to tax revenue if Northern Ireland&#39;s economy grows faster inside a larger state. These figures set out the model, its assumptions and its results.</p>
+    <ol class="facts">
+<li class="fact">
+<h2>Modelled year-one cost of a united Ireland</h2>
+<p class="stat">€3 billion</p>
+<p class="meta">2023 &middot; Northern Ireland within a united Ireland</p>
+<p class="note">Combines the inherited deficit, €1bn of extra investment, and the first year of wage and pension convergence.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 7. Underlying data: Author&#39;s model.</p>
+<p class="caveat"><strong>Note:</strong> A scenario, not a forecast. It assumes the UK pays pensions on a pro-rata basis and that growth responds to policy.</p>
+</li>
+<li class="fact">
+<h2>Year-one cost as a share of united Ireland GNI*</h2>
+<p class="stat">less than 0.75%</p>
+<p class="meta">2023 &middot; United Ireland</p>
+<p class="note">Equivalent to about 1.8% of current combined tax revenue in the two jurisdictions.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 27. Underlying data: Author&#39;s model.</p>
+
+</li>
+<li class="fact">
+<h2>Year-one cost of phasing public sector pay equalisation over 15 years</h2>
+<p class="stat">€152 million, rising by €152 million a year</p>
+<p class="meta">2023 &middot; Northern Ireland</p>
+<p class="note">Fifteen years is half the time Germany took to converge public sector pay after reunification.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 25. Underlying data: Author&#39;s model.</p>
+
+</li>
+<li class="fact">
+<h2>Annual increase in pension cost as liability transfers to Ireland</h2>
+<p class="stat">€115 million a year</p>
+<p class="meta">2023 &middot; Northern Ireland</p>
+<p class="note">Liability transfers in proportion to years of contributions paid to the UK, over up to 40 years.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 25. Underlying data: Author&#39;s model.</p>
+
+</li>
+<li class="fact">
+<h2>Fiscal path A: 3% above recent growth</h2>
+<p class="stat">surplus by year 5; €6.7 billion surplus by year 10</p>
+<p class="meta">first decade &middot; Northern Ireland within a united Ireland</p>
+<p class="note">Replicates the best Central European performers after EU accession.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 31. Underlying data: Author&#39;s model.</p>
+<p class="caveat"><strong>Note:</strong> Path A is the optimistic case. It depends on policy change delivering growth that Northern Ireland has not had in 25 years.</p>
+</li>
+<li class="fact">
+<h2>Fiscal path B: 2% above recent growth</h2>
+<p class="stat">surplus by year 6; €3.6 billion surplus by year 10</p>
+<p class="meta">first decade &middot; Northern Ireland within a united Ireland</p>
+<p class="note">The median Central European experience, with convergence over about 40 years.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 31. Underlying data: Author&#39;s model.</p>
+
+</li>
+<li class="fact">
+<h2>Fiscal path C: 1% above recent growth</h2>
+<p class="stat">break-even in year 9</p>
+<p class="meta">first decade &middot; Northern Ireland within a united Ireland</p>
+<p class="note">The slowest of the three scenarios still reaches break-even within a decade.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 31. Underlying data: Author&#39;s model.</p>
+
+</li>
+<li class="fact">
+<h2>Break-even year if the UK pays no pensions at all</h2>
+<p class="stat">year 14 (1% growth), year 10 (2%), year 8 (3%)</p>
+<p class="meta">first decade plus &middot; Northern Ireland within a united Ireland</p>
+<p class="note">The paper&#39;s stated worst case, which it argues is politically very unlikely.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 32. Underlying data: Author&#39;s model.</p>
+
+</li>
+<li class="fact">
+<h2>Current tax and PRSI revenue</h2>
+<p class="stat">€138 billion vs €26 billion</p>
+<p class="meta">2023 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">The Republic&#39;s tax base is more than five times Northern Ireland&#39;s.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 27. Underlying data: CSO / ONS.</p>
+
+</li>
+<li class="fact">
+<h2>Effect on the Republic&#39;s debt ratio if it took on no UK debt</h2>
+<p class="stat">debt falls from 61% to 51% of GNI*</p>
+<p class="meta">2023 &middot; United Ireland</p>
+<p class="note">Because GNI* would rise by about 20% while debt stays static.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 22. Underlying data: Author&#39;s calculation.</p>
+<p class="caveat"><strong>Note:</strong> This assumes no UK debt is transferred and no new borrowing for transition costs.</p>
+</li>
+    </ol>
+    <section class="block" aria-labelledby="points-to">
+      <h2 id="points-to">What this points to</h2>
+      <p>The model assumes Northern Ireland matches the performance of Central European states after EU accession, and that is the point: those states changed their policy environment and their growth followed. The paper holds prices constant, excludes EU or US transition funding, and assumes the UK pays pensions pro rata, all of which are conservative choices. Under all three published growth paths the inherited deficit closes within a decade.</p>
+    </section>
+    <p class="outro">The model&#39;s central claim is that even the slowest growth path reaches break-even within nine years, and the fastest produces a surplus by year five. That is a strong result, and it rests on assumptions a united Ireland would control: €1 billion a year of extra investment, phased pay equalisation, and a growth boost drawn from Central European experience.</p>
+    <nav class="related" aria-label="Related statistical pages">
+      <h2>Related</h2>
+      <ul>
+        <li><a href="../pensions-debt-unity/">Pensions and national debt in a united Ireland: 10 facts</a></li>
+        <li><a href="../tax-north-south/">Tax north and south: 10 statistics</a></li>
+        <li><a href="../deconstructing-14-billion/">Deconstructing the £14 billion subvention: 10 figures</a></li>
+      </ul>
+    </nav>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><a href="../methodology.html">How these figures were selected and sourced</a></p>
+    <p class="noprint">Corrections: <a href="mailto:info@fabricationbelfast.com">info@fabricationbelfast.com</a>. Page references point to the linked PDF.</p>
+  </div>
+</footer>
+</body>
+</html>

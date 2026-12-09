@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Population, migration and ageing: the statistics | Tá.ie</title>
+<meta name="description" content="Population size, growth, age structure and migration in the Republic and Northern Ireland, with source pages.">
+<link rel="canonical" href="https://xn--t-ufa.ie/statistics/population-migration-statistics/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Population, migration and ageing: the statistics">
+<meta property="og:description" content="Population size, growth, age structure and migration in the Republic and Northern Ireland, with source pages.">
+<meta property="og:url" content="https://xn--t-ufa.ie/statistics/population-migration-statistics/">
+<style>
+  :root {
+    --ink: #2d2a24;
+    --muted: #5c5546;
+    --faint: #6f6757;
+    --paper: #f7f4ee;
+    --card: #fffdf7;
+    --line: #e5decf;
+    --green: #174a2e;
+    --green-dark: #123c25;
+    --wash: #ece5d6;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  a { color: var(--green); }
+  a:focus-visible, summary:focus-visible {
+    outline: 2px solid #9ab894;
+    outline-offset: 2px;
+  }
+  .skip {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--green);
+    color: #fff;
+    padding: 10px 16px;
+    z-index: 10;
+  }
+  .skip:focus { left: 12px; top: 12px; }
+  header.site {
+    border-bottom: 1px solid var(--line);
+    background: #fbf8f1;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  header.site .wrap {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 18px;
+    padding-bottom: 14px;
+  }
+  .brand {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 0.3px;
+    color: var(--green);
+  }
+  .brand a { text-decoration: none; color: inherit; }
+  .section-name {
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  main { padding: 34px 0 10px; }
+  .crumbs {
+    margin: 0 0 18px;
+    font-size: 13px;
+    color: var(--faint);
+  }
+  .crumbs a { text-decoration: none; border-bottom: 1px solid #c9d8c1; }
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 5vw, 40px);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    color: var(--green);
+  }
+  .standfirst {
+    margin: 0 0 22px;
+    font-size: 20px;
+    line-height: 1.45;
+    color: #4a453a;
+  }
+  .intro { margin: 0 0 30px; }
+  .facts {
+    list-style: none;
+    counter-reset: fact;
+    margin: 0;
+    padding: 0;
+  }
+  .fact {
+    counter-increment: fact;
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px 22px 18px 66px;
+    margin: 0 0 16px;
+  }
+  .fact::before {
+    content: counter(fact, decimal-leading-zero);
+    position: absolute;
+    left: 20px;
+    top: 22px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #6f8f68;
+    font-variant-numeric: tabular-nums;
+  }
+  .fact h2 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    line-height: 1.35;
+  }
+  .fact .stat {
+    margin: 0 0 6px;
+    font-size: 25px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .fact .meta {
+    margin: 0 0 10px;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    color: var(--faint);
+  }
+  .fact .note { margin: 0 0 10px; }
+  .fact .source {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .fact .caveat {
+    margin: 10px 0 0;
+    padding: 10px 12px;
+    background: #fbf6ea;
+    border-left: 3px solid #d8c79a;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #5c5443;
+  }
+  .tag {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: #f0e6cf;
+    color: #7a5d18;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: 1px;
+  }
+  .block {
+    margin: 34px 0 0;
+    padding: 24px 26px;
+    background: #f1efe6;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+  }
+  .block h2 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .block p { margin: 0; }
+  .outro { margin: 26px 0 0; }
+  .related {
+    margin: 40px 0 0;
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+  }
+  .related h2 {
+    margin: 0 0 12px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+  }
+  .related ul { margin: 0; padding: 0; list-style: none; }
+  .related li { margin: 0 0 9px; }
+  .related a { text-decoration: none; border-bottom: 1px solid #c9d8c1; }
+  footer.site {
+    margin-top: 46px;
+    border-top: 1px solid var(--line);
+    padding: 22px 0 40px;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  footer.site p { margin: 0 0 8px; }
+  .hub-group { margin: 0 0 30px; }
+  .hub-group h2 {
+    margin: 0 0 10px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--faint);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 7px;
+  }
+  .hub-group ul { margin: 0; padding: 0; list-style: none; }
+  .hub-group li { margin: 0 0 12px; }
+  .hub-group a { font-weight: 600; text-decoration: none; }
+  .hub-group a:hover { text-decoration: underline; }
+  .hub-group .hub-desc { margin: 2px 0 0; font-size: 14px; color: var(--muted); }
+  .method h2 { margin: 30px 0 8px; font-size: 21px; color: var(--green); }
+  .method h3 { margin: 22px 0 6px; font-size: 17px; }
+  .method ul { padding-left: 22px; }
+  .method li { margin: 0 0 6px; }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .fact { padding: 20px 18px 16px 18px; }
+    .fact::before { position: static; display: block; margin-bottom: 6px; }
+    .fact .stat { font-size: 22px; }
+    .block { padding: 20px; }
+  }
+  @media print {
+    body { background: #fff; }
+    .fact, .block { break-inside: avoid; }
+    .related, footer.site .noprint { display: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <p class="brand"><a href="/">Tá.ie</a></p>
+    <p class="section-name">Statistics</p>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <p class="crumbs"><a href="../">Statistics</a></p>
+    <h1>Population, migration and ageing: the statistics</h1>
+    <p class="standfirst">The Republic&#39;s population is growing faster and is younger, and migration is the main reason.</p>
+    <p class="intro">Population is the denominator in almost every economic comparison. The Republic has more than two and a half times Northern Ireland&#39;s population, a younger age structure and faster growth driven largely by migration. These figures establish the baseline.</p>
+    <ol class="facts">
+<li class="fact">
+<h2>Population, Republic and Northern Ireland</h2>
+<p class="stat">5.06 million vs 1.91 million</p>
+<p class="meta">2022 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">The Republic has more than two and a half times the population of Northern Ireland.</p>
+<p class="source">Source: <a href="https://www.esri.ie/system/files/publications/RS203.pdf" rel="noopener">Economic Overview of Ireland and Northern Ireland</a>, p. 24, Table 3.1. Underlying data: CSO / NISRA / OECD.</p>
+<p class="caveat"><strong>Note:</strong> These are mid-year estimates on different collection systems; small revisions are routine.</p>
+</li>
+<li class="fact">
+<h2>Population growth, 2010 to 2022</h2>
+<p class="stat">11.2% vs 5.9%</p>
+<p class="meta">2010-2022 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">Much of the Republic&#39;s faster growth came from net inward migration rather than births alone.</p>
+<p class="source">Source: <a href="https://www.esri.ie/system/files/publications/RS203.pdf" rel="noopener">Economic Overview of Ireland and Northern Ireland</a>, p. 24. Underlying data: CSO / NISRA.</p>
+
+</li>
+<li class="fact">
+<h2>Republic of Ireland population growth</h2>
+<p class="stat">1.3% a year</p>
+<p class="meta">2016-2022 &middot; Republic of Ireland</p>
+<p class="note">The model assumes Northern Ireland could sustain 1% working-age growth a year after unity.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 29. Underlying data: CSO.</p>
+
+</li>
+<li class="fact">
+<h2>Projected working-age population growth</h2>
+<p class="stat">under 1% to 2028 vs 8.5% over 2021 to 2031</p>
+<p class="meta">2021-2031 &middot; Northern Ireland vs Republic of Ireland</p>
+<p class="note">The Republic&#39;s figure is the CSO&#39;s moderate growth scenario. Different projection vintages, so treat with care.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 29. Underlying data: NISRA / CSO projections.</p>
+
+</li>
+<li class="fact">
+<h2>School leavers moving outside Northern Ireland to study</h2>
+<p class="stat">about 5,000 a year; over two-thirds do not return</p>
+<p class="meta">recent &middot; Northern Ireland</p>
+<p class="note">The paper also notes that 64% of Northern Ireland graduates who study in Britain remain there.</p>
+<p class="source">Source: <a href="https://all-islandeconomy.com/wp-content/uploads/2025/06/21614_Public_Finances_UPDATED.pdf" rel="noopener">The Projected Public Finances of the Early Years of a United Ireland, and the Northern Ireland Subvention</a>, p. 29. Underlying data: Author&#39;s review of NISRA data.</p>
+
+</li>
+<li class="fact">
+<h2>Share of population aged 65 and over</h2>
+<p class="stat">15.0% vs 17.6%</p>
+<p class="meta">2022 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">Northern Ireland has the older age profile, which raises future pension and health costs.</p>
+<p class="source">Source: <a href="https://www.esri.ie/system/files/publications/RS203.pdf" rel="noopener">Economic Overview of Ireland and Northern Ireland</a>, p. 24, Table 3.1. Underlying data: OECD regional statistics.</p>
+
+</li>
+<li class="fact">
+<h2>Share of population aged 15 to 64</h2>
+<p class="stat">65.3% vs 63.3%</p>
+<p class="meta">2022 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">The Republic has a two-point larger working-age share, which flatters its dependency ratios.</p>
+<p class="source">Source: <a href="https://www.esri.ie/system/files/publications/RS203.pdf" rel="noopener">Economic Overview of Ireland and Northern Ireland</a>, p. 24, Table 3.1. Underlying data: OECD regional statistics.</p>
+
+</li>
+<li class="fact">
+<h2>Share of population aged under 15</h2>
+<p class="stat">19.7% vs 19.1%</p>
+<p class="meta">2022 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">The child share is almost identical, so the age difference between the two populations is concentrated at the older end.</p>
+<p class="source">Source: <a href="https://www.esri.ie/system/files/publications/RS203.pdf" rel="noopener">Economic Overview of Ireland and Northern Ireland</a>, p. 25, Table 3.1. Underlying data: OECD regional statistics.</p>
+
+</li>
+<li class="fact">
+<h2>Old-age dependency ratio</h2>
+<p class="stat">23.1 vs 27.7</p>
+<p class="meta">2022 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">Ratio of people aged 65 and over to people aged 15 to 64. Higher means fewer workers per pensioner.</p>
+<p class="source">Source: <a href="https://www.esri.ie/system/files/publications/RS203.pdf" rel="noopener">Economic Overview of Ireland and Northern Ireland</a>, p. 25, Table 3.1. Underlying data: OECD regional statistics.</p>
+
+</li>
+<li class="fact">
+<h2>Total dependency ratio</h2>
+<p class="stat">53.2 vs 57.9</p>
+<p class="meta">2022 &middot; Republic of Ireland vs Northern Ireland</p>
+<p class="note">Children and people aged 65 and over relative to the working-age population. Higher means more dependants per worker.</p>
+<p class="source">Source: <a href="https://www.esri.ie/system/files/publications/RS203.pdf" rel="noopener">Economic Overview of Ireland and Northern Ireland</a>, p. 25, Table 3.1. Underlying data: OECD regional statistics.</p>
+
+</li>
+    </ol>
+    <section class="block" aria-labelledby="points-to">
+      <h2 id="points-to">What this points to</h2>
+      <p>The figures are historical estimates, and projections depend on migration assumptions that have been wrong before. What they show is a Republic with more than two and a half times Northern Ireland&#39;s population, a younger age structure and faster growth driven largely by migration. That is a larger tax base and more workers per pensioner, and it is the demographic position a united Ireland would build on.</p>
+    </section>
+    <p class="outro">The demographic difference is an advantage for the all-island economy. A younger, faster-growing population supports a larger tax base and more workers per pensioner, and Northern Ireland&#39;s older population is a fiscal cost that a larger state is better placed to carry. A united Ireland would pool both, which is how the Republic&#39;s demographic strength reaches the north.</p>
+    <nav class="related" aria-label="Related statistical pages">
+      <h2>Related</h2>
+      <ul>
+        <li><a href="../education-outcomes/">Education outcomes north and south: 10 statistics</a></li>
+        <li><a href="../cost-of-unity-first-decade/">The first decade of a united Ireland: 10 fiscal projections</a></li>
+        <li><a href="../cross-border-trade-statistics/">Cross-border trade: 10 statistics</a></li>
+      </ul>
+    </nav>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><a href="../methodology.html">How these figures were selected and sourced</a></p>
+    <p class="noprint">Corrections: <a href="mailto:info@fabricationbelfast.com">info@fabricationbelfast.com</a>. Page references point to the linked PDF.</p>
+  </div>
+</footer>
+</body>
+</html>
